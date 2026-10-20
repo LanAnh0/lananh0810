@@ -1,0 +1,67 @@
+.services__info{
+    display: flex;
+    gap: 24px;
+    margin-top: 45px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.services__info--item{
+    flex: 1 1 0;
+    padding: 30px 24px;
+    text-align: center;
+    border-radius: 20px;
+    color: #fff;
+    transition: all .3s ease-in-out;
+}
+
+/* Tím, vàng, hồng như bản gốc (tím và hồng đậm hơn để chữ trắng dễ đọc) */
+.services__info--item:nth-child(1){
+    background-color: #5B5BD6;
+}
+
+.services__info--item:nth-child(2){
+    background-color: rgb(249, 215, 76);
+    color: #2E2600;
+}
+
+.services__info--item:nth-child(3){
+    background-color: #D92D42;
+}
+
+.services__icon{
+    font-size: 48px;
+}
+
+.services__info--item .info__item--title{
+    color: inherit;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.services__info--item .info__item--description{
+    font-size: 14px;
+}
+
+.services__info--item:hover{
+    transform: translateY(-10px);
+}
+
+.services__footer{
+    margin-top: 30px;
+    text-align: center;
+    color: #454360;
+}
+
+.services__footer a {
+    font-weight: 600;
+}
+
+/* RESPONSIVE */
+
+@media only screen and (max-width: 1023px){
+    .services__info{
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

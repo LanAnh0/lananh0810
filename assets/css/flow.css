@@ -1,0 +1,115 @@
+/* Sơ đồ luồng: mỗi ô và mũi tên đặt theo toạ độ px trong khung .flow.
+   Khung rộng hơn màn hình thì cuộn ngang trong .flow-scroll. */
+
+.flow-scroll{
+    overflow-x: auto;
+    padding: 14px 0 6px;
+}
+
+.flow{
+    position: relative;
+    font-size: 12px;
+    line-height: 16px;
+}
+
+.flow .arrow{
+    position: absolute;
+    overflow: visible;
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.flow .arrow--dashed{
+    stroke-dasharray: 5 5;
+}
+
+.node{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 6px 8px;
+    border-radius: 12px;
+    font-weight: 600;
+    color: #454360;
+    transition: transform .3s ease-in-out, box-shadow .3s ease-in-out;
+}
+
+.node:hover{
+    transform: translateY(-3px);
+    box-shadow: 0px 5px 20px 0px rgb(69 67 96 / 15%);
+}
+
+.node--diamond{
+    border-radius: 0;
+    font-weight: 700;
+    clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+
+.node--diamond:hover{
+    transform: none;
+    box-shadow: none;
+}
+
+.node--rich{
+    font-weight: 400;
+    padding: 6px 10px;
+}
+
+/* Màu ô */
+.n-white{ background: #fff; }
+.n-slate{ background: #F4F4FB; }
+.n-purple-soft{ background: #ECECFC; color: #3B3B9E; }
+.n-purple-line{ background: #fff; border: 2px solid #5B5BD6; }
+.n-purple-dash{ background: #fff; border: 2px dashed #5B5BD6; color: #3B3B9E; }
+.n-purple{ background: #5B5BD6; color: #fff; }
+.n-yellow-soft{ background: #FEF5CF; color: #4A3B00; }
+.n-yellow-mid{ background: #FEF0B0; color: #4A3B00; }
+.n-yellow-line{ background: #fff; border: 2px solid #F9D74C; }
+.n-yellow{ background: #F9D74C; color: #2E2600; font-weight: 700; }
+.n-pink-soft{ background: #FFE4E8; color: #9F1239; }
+.n-pink{ background: #D92D42; color: #fff; font-weight: 700; }
+.n-teal-soft{ background: #DDF8F1; color: #0B5A48; }
+.n-teal{ background: #44D7B6; color: #06372C; }
+.n-gray-line{ background: #fff; border: 2px solid #C9C7E0; }
+.n-purple-border{ border: 2px solid #5B5BD6; }
+.n-pink-border{ border: 2px solid #D92D42; }
+
+/* Nhãn trên mũi tên và chú thích */
+.flow-label{
+    position: absolute;
+    text-align: center;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+}
+
+.flow-note{
+    position: absolute;
+    font-size: 12px;
+    line-height: 17px;
+    color: #5E5C7F;
+}
+
+.flow-note b{
+    color: #454360;
+}
+
+/* Làn trong sơ đồ swimlane */
+.lane{
+    position: absolute;
+    border-radius: 12px;
+}
+
+.lane--warm{ background: #FFFBEA; }
+.lane--cool{ background: #F4F4FB; }
+
+.lane-label{
+    position: absolute;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+}

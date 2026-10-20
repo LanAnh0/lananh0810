@@ -1,0 +1,188 @@
+.content__title{
+    color: #454360;
+    font-weight: 700;
+    font-size: 36px;
+    position: relative;
+    white-space: nowrap;
+    width: fit-content;
+}
+
+/* Cụm chấm trang trí sau tiêu đề mục */
+.content__title:before{
+    content: "";
+    display: block;
+    height: 37px;
+    width: 37px;
+    left: -14px;
+    top: -14px;
+    position: absolute;
+    z-index: -1;
+    background-image: radial-gradient(#FFD15C 2px, transparent 2.5px);
+    background-size: 9px 9px;
+}
+
+.content__lead{
+    margin-top: 12px;
+    max-width: 760px;
+}
+
+.about__info{
+    display: flex;
+    align-items: flex-start;
+    margin-top: 60px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about__info--img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 20%;
+    flex-shrink: 0;
+}
+
+.about__introduction{
+    position: relative;
+    margin-left: 50px;
+    background: #ffffff;
+    padding: 30px;
+    display: flex;
+    gap: 30px;
+    width: 77.664%;
+    border-radius: 20px 20px 20px 20px;
+    box-shadow: 0px 5px 20px 0px rgb(69 67 96 / 10%);
+}
+
+/* Mũi nhọn chỉ về phía ảnh */
+.about__introduction:before{
+    content: "";
+    width: 0;
+    height: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-right: 15px solid #FFF;
+    position: absolute;
+    left: -15px;
+    top: 20%;
+}
+
+.about__introduction--info{
+    width: 55%;
+}
+
+.introduce + .introduce{
+    margin-top: 10px;
+}
+
+.introduce b{
+    color: #454360;
+}
+
+.about__buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 12px;
+    margin-top: 10px;
+}
+
+.about__highlights{
+    width: 45%;
+}
+
+.about__highlights h4{
+    margin-bottom: 12px;
+}
+
+.about__highlights ul{
+    list-style: none;
+}
+
+.about__highlights li{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.about__highlights li i{
+    font-size: 20px;
+    color: #FF4C60;
+    margin-top: 2px;
+}
+
+.about__footer{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 60px;
+}
+
+.about__footer--item{
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.icon{
+    margin-right: 20px;
+    font-size: 40px;
+    color: #DEDEEA;
+}
+
+.item__info--value{
+    font-size: 30px
+}
+
+.item__info--name{
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+
+/* MOBILE + TABLET */
+@media only screen and (max-width: 1023px){
+    .about__info{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about__introduction{
+        margin: 20px 0;
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .about__introduction:before{
+        display: none;
+    }
+
+    .about__introduction--info,
+    .about__highlights{
+        width: 100%;
+    }
+
+    .about__footer{
+        justify-content: flex-start;
+        margin-top: 10px;
+    }
+
+    .about__footer--item{
+        padding: 20px;
+        border-radius: 20px;
+        background: #fff;
+        width: 248px;
+        box-shadow: 0px 5px 20px 0px rgb(69 67 96 / 10%);
+    }
+}
+
+@media only screen and (max-width: 767px){
+    .content__title{
+        font-size: 30px;
+        white-space: normal;
+    }
+    .about__footer--item{
+        width: 100%;
+    }
+}

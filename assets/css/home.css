@@ -1,0 +1,120 @@
+#home{
+    height: 100vh;
+    min-height: 560px;
+    display: flex;
+    justify-content: center;
+}
+
+.home__content {
+    display: flex;
+    flex-direction: column;
+    color: #353353;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#home .avatar{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    object-position: 50% 22%;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    box-shadow: 0px 5px 20px 0px rgb(69 67 96 / 15%);
+}
+
+.home__social ul{
+    display: flex;
+    list-style-type: none;
+    text-align: center;
+    justify-content: center;
+}
+
+.home__social ul li{
+    margin: 0 .75rem;
+}
+
+.home__social ul li a{
+    color: #353353;
+    transition: .4s ease;
+}
+
+.home__social ul li a:hover{
+    color: #FFD15C;
+}
+
+.home__social ul li i {
+    font-size: 22px;
+}
+
+.home__name{
+    text-align: center;
+    font-size: 36px;
+    margin: 10px 10px 0;
+}
+
+.home__name h1{
+    font-size: 48px;
+}
+
+.home__tagline{
+    max-width: 560px;
+    margin: 0 16px 16px;
+    font-size: 15px;
+    color: #5E5C7F;
+}
+
+/* Hiệu ứng gõ chữ */
+.home__description p{
+    font-size: 16px;
+    text-shadow: 0 0 100px #353353;
+    text-align: center;
+    overflow: hidden; /* Chữ chỉ hiện dần theo animation */
+    border-right: .15em solid #353353; /* Con trỏ */
+    white-space: nowrap; /* Giữ chữ trên một dòng */
+    margin: 0 auto 16px auto;
+    letter-spacing: .15em;
+    animation: typing 3.5s steps(30) infinite, blink-caret .75s step-end infinite;
+}
+
+.home__description b{
+    color: #D92D42;
+}
+
+.home__actions{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* ANIMATION DESCRIPTION TEXT*/
+@keyframes typing {
+    from { width: 0 }
+    70%, 90% { width: 100% }
+}
+
+/* Con trỏ nhấp nháy */
+@keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: #353353; }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .home__description p{
+        animation: none;
+        border-right: none;
+    }
+}
+
+/* RESPONSIVE */
+
+@media only screen and (max-width: 767px){
+    .home__name h1{
+        font-size: 34px;
+    }
+    .home__description p{
+        letter-spacing: .08em;
+    }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Business Analyst</title>
+  <rect width="64" height="64" rx="14" fill="#454360"/>
+  <rect x="21" y="8" width="22" height="15" rx="3.5" fill="#FFD15C"/>
+  <path d="M32 23v8M15 31h34M15 31v8M49 31v8" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="4" y="39" width="22" height="15" rx="3.5" fill="#FF4C60"/>
+  <rect x="38" y="39" width="22" height="15" rx="3.5" fill="#44D7B6"/>
+</svg>

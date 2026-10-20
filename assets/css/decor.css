@@ -1,0 +1,109 @@
+/* Icon trang trí liên quan tới công việc BA, rải theo từng mục và di chuyển theo chuột (Parallax.js).
+   Parallax.js tự đặt left/top = 0 cho từng layer, nên vị trí phải dùng !important như bản gốc. */
+
+.has-decor{
+    position: relative;
+}
+
+/* Nội dung nằm trên lớp icon */
+.has-decor > :not(.decor){
+    position: relative;
+    z-index: 1;
+}
+
+.decor{
+    position: absolute !important;
+    top: 0;
+    bottom: 0;
+    left: -8%;
+    right: -8%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Phần đầu trang: icon trải khắp khung */
+.decor--hero{
+    left: 0;
+    right: 0;
+}
+
+.decor .layer{
+    position: absolute !important;
+}
+
+.dc{
+    font-size: 30px;
+    line-height: 1;
+    opacity: .85;
+}
+
+.dc-lg{
+    font-size: 38px;
+}
+
+.dc-yellow{ color: #FFD15C; }
+.dc-pink{ color: #FF4C60; }
+.dc-purple{ color: #6C6CE5; }
+.dc-teal{ color: #44D7B6; }
+
+/* Vị trí trong phần đầu trang (tránh vùng chữ ở giữa) */
+.h1{ left: 6% !important; top: 12% !important; }
+.h2{ left: 22% !important; top: 6% !important; }
+.h3{ left: 40% !important; top: 10% !important; }
+.h4{ left: 62% !important; top: 6% !important; }
+.h5{ left: 80% !important; top: 12% !important; }
+.h6{ left: 93% !important; top: 26% !important; }
+.h7{ left: 3% !important; top: 38% !important; }
+.h8{ left: 16% !important; top: 58% !important; }
+.h9{ left: 87% !important; top: 52% !important; }
+.h10{ left: 75% !important; top: 74% !important; }
+.h11{ left: 8% !important; top: 82% !important; }
+.h12{ left: 30% !important; top: 88% !important; }
+.h13{ left: 58% !important; top: 90% !important; }
+.h14{ left: 92% !important; top: 85% !important; }
+
+/* Vị trí ở hai lề của các mục thường */
+.g1{ left: 1% !important; top: 8% !important; }
+.g2{ left: 4% !important; top: 32% !important; }
+.g3{ left: .5% !important; top: 57% !important; }
+.g4{ left: 3.5% !important; top: 82% !important; }
+.g5{ left: 96% !important; top: 12% !important; }
+.g6{ left: 93.5% !important; top: 38% !important; }
+.g7{ left: 96.5% !important; top: 63% !important; }
+.g8{ left: 94% !important; top: 88% !important; }
+
+/* Mục dự án: phần trên là POS, giữa là fintech, dưới là chữ ký số */
+.w1{ left: 1% !important; top: 4% !important; }
+.w2{ left: 96% !important; top: 6% !important; }
+.w3{ left: 4% !important; top: 14% !important; }
+.w4{ left: 93.5% !important; top: 17% !important; }
+.w5{ left: 1.5% !important; top: 25% !important; }
+.w6{ left: 96.5% !important; top: 28% !important; }
+.w7{ left: 3.5% !important; top: 38% !important; }
+.w8{ left: 94% !important; top: 40% !important; }
+.w9{ left: 1% !important; top: 49% !important; }
+.w10{ left: 96.5% !important; top: 52% !important; }
+.w11{ left: 4% !important; top: 60% !important; }
+.w12{ left: 93.5% !important; top: 63% !important; }
+.w13{ left: 1.5% !important; top: 72% !important; }
+.w14{ left: 96% !important; top: 75% !important; }
+.w15{ left: 3.5% !important; top: 84% !important; }
+.w16{ left: 94% !important; top: 87% !important; }
+.w17{ left: 1% !important; top: 94% !important; }
+.w18{ left: 96.5% !important; top: 96% !important; }
+
+/* Màn hình hẹp không có lề: chỉ giữ icon ở phần đầu trang, làm nhạt đi */
+@media only screen and (max-width: 1023px){
+    .decor:not(.decor--hero){
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 767px){
+    .decor--hero .dc{
+        opacity: .45;
+    }
+    .h3, .h4, .h8, .h9, .h10{
+        display: none !important;
+    }
+}

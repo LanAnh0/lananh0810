@@ -1,0 +1,201 @@
+/* Thanh lọc dự án */
+.recentWork__nav {
+    margin-top: 30px;
+}
+
+.recentWork__nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 30px;
+    list-style-type: none;
+}
+
+.recentWork__filter{
+    min-height: 44px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    color: #5E5C7F;
+    font-weight: bold;
+    transition: all .5s ease-in-out;
+}
+
+.recentWork__filter:hover{
+    color: #C99A00;
+}
+
+.recentWork__filter.is-active{
+    color: #D92D42;
+    border-bottom-color: #FF4C60;
+}
+
+.recentWork__container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+/* Thẻ case study */
+.case-card{
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 5px 20px 0px rgb(69 67 96 / 10%);
+}
+
+.case-card[hidden]{
+    display: none;
+}
+
+.case-card__head{
+    padding: 32px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #454360;
+}
+
+.case-card--purple .case-card__head{ background: #ECECFC; }
+.case-card--yellow .case-card__head{ background: #FEF5CF; }
+.case-card--pink .case-card__head{ background: #FFE4E8; }
+
+.case-card__meta{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    font-size: 14px;
+}
+
+.case-tag{
+    border-radius: 60px;
+    padding: 3px 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.case-card--purple .case-tag{ background: #5B5BD6; color: #fff; }
+.case-card--yellow .case-tag{ background: #F9D74C; color: #2E2600; }
+.case-card--pink .case-tag{ background: #D92D42; color: #fff; }
+
+.case-card__title{
+    font-size: 30px;
+}
+
+.case-card__desc{
+    max-width: 860px;
+}
+
+.case-card__body{
+    padding: 32px 40px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.case-card__body h4{
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.case-facts{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.case-fact{
+    background: #F9F9FF;
+    border-radius: 16px;
+    padding: 18px 20px;
+}
+
+.case-fact__label{
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.case-fact__value{
+    font-size: 16px;
+    font-weight: 600;
+    color: #454360;
+}
+
+.case-fact--slate{ background: #F4F4FB; }
+.case-fact--slate .case-fact__label{ color: #6E6B8F; }
+.case-fact--rose{ background: #FFE4E8; }
+.case-fact--rose .case-fact__label{ color: #9F1239; }
+.case-fact--gold{ background: #F9D74C; }
+.case-fact--gold .case-fact__label{ color: #4A3B00; }
+.case-fact--gold .case-fact__value{ color: #2E2600; }
+.case-fact--violet{ background: #ECECFC; }
+
+.case-card--purple .case-fact__label{ color: #4B4BC8; }
+.case-card--pink .case-fact--violet .case-fact__label{ color: #4B4BC8; }
+
+.case-list{
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 12px 32px;
+}
+
+.case-list li{
+    display: flex;
+    gap: 10px;
+}
+
+.case-list li i{
+    font-size: 20px;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.case-list b{
+    color: #454360;
+}
+
+.case-card--purple .case-list i{ color: #5B5BD6; }
+.case-card--yellow .case-list i{ color: #B8960A; }
+.case-card--pink .case-list i{ color: #D92D42; }
+
+.case-flows{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px 40px;
+}
+
+.case-flow{
+    flex: 1 1 440px;
+    min-width: 0;
+}
+
+.case-flow--wide{
+    flex-basis: 100%;
+}
+
+.case-flow p{
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+
+@media only screen and (max-width: 767px){
+    .case-card__head,
+    .case-card__body{
+        padding: 24px 20px;
+    }
+    .case-card__title{
+        font-size: 24px;
+    }
+    .case-list{
+        grid-template-columns: 1fr;
+    }
+}

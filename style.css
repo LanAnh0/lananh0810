@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f9f9ff;
+    color: #5E5C7F;
+    line-height: 1.65;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #454360;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+a{
+    color: #D92D42;
+}
+
+.container{
+    position: relative;
+}
+
+.wrapper__content--item{
+    display: flex;
+    flex-direction: column;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 90px;
+}
+
+/* CONTENT */
+
+.wrapper__content{
+    margin-left: 110px;
+    /* Cắt phần thẻ đang nằm ngoài màn hình chờ trượt vào, để trang không bị kéo rộng */
+    overflow-x: clip;
+}
+
+.content{
+    max-width: 1080px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 24px 80px;
+}
+
+/* Nền hồng đậm hơn #FF4C60 một chút để chữ trắng đủ tương phản */
+.button{
+    display: inline-block;
+    background: #D92D42;
+    border-radius: 60px;
+    padding: 12px 32px;
+    margin-top: 20px;
+    color: white;
+    font-family: inherit;
+    font-weight: bold;
+    outline: none;
+    border: none;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.button:hover{
+    transform: scale(1.05);
+    color: white;
+}
+
+.button:focus-visible{
+    outline: 3px solid #FFD15C;
+    outline-offset: 3px;
+}
+
+.button--ghost{
+    background: transparent;
+    color: #D92D42;
+    box-shadow: inset 0 0 0 2px #D92D42;
+}
+
+.button--ghost:hover{
+    color: #D92D42;
+}
+
+/* CHUYỂN NGÔN NGỮ */
+.lang-switch{
+    position: fixed;
+    top: 20px;
+    right: 24px;
+    z-index: 5;
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+    background: #fff;
+    border-radius: 60px;
+    box-shadow: 0px 5px 20px 0px rgb(69 67 96 / 15%);
+}
+
+.lang-switch__btn{
+    min-width: 44px;
+    min-height: 40px;
+    padding: 0 12px;
+    border: none;
+    border-radius: 60px;
+    background: transparent;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    color: #5E5C7F;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+}
+
+.lang-switch__btn:hover{
+    color: #C99A00;
+}
+
+.lang-switch__btn.is-active{
+    background: #D92D42;
+    color: #fff;
+}
+
+.lang-switch__btn:focus-visible{
+    outline: 3px solid #FFD15C;
+    outline-offset: 2px;
+}
+
+@media only screen and (max-width: 767px){
+    .lang-switch{
+        top: 12px;
+        right: 12px;
+    }
+}
+
+/* SCROLLBAR */
+html ::-webkit-scrollbar {
+    border-radius: 0;
+    width: 8px;
+}
+html ::-webkit-scrollbar-thumb {
+    background-color: rgba(22,24,35,.06);
+    border-radius: 4px;
+}
+
+html ::-webkit-scrollbar-track {
+    background-color: transparent;
+    border-radius: 0;
+}
+
+/* RESPONSIVE */
+
+/* MOBILE */
+
+@media only screen and (max-width: 767px){
+    .wrapper__content {
+        margin-left: 0;
+    }
+    .wrapper__content--item {
+        height: fit-content;
+        padding-top: 60px;
+    }
+    .content{
+        padding: 0 16px 60px;
+    }
+}
+
+/* TABLET */
+
+@media(min-width: 768px) and (max-width: 1023px) {
+    .wrapper__content--item {
+        height: fit-content;
+    }
+}
+
+/* ANIMATED: app.js thêm class .default khi phần tử nằm trong màn hình */
+
+.leftToRight{
+    transform: translateX(-200%);
+    transition: all 1s;
+}
+
+.leftToRight.default{
+    transform: translateX(0);
+}
+
+.RightToLeft{
+    transform: translateX(200%);
+    transition: all 1s;
+}
+
+.RightToLeft.default{
+    transform: translateX(0)
+}
+
+.zoom{
+    transform: scale(0);
+    transition: all 1s;
+}
+
+.zoom.default{
+    transform: scale(1)
+}
+
+/* Thẻ cao (case study) hiện dần từ dưới lên thay vì phóng to */
+.fadeUp{
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 1s, transform 1s;
+}
+
+.fadeUp.default{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior: auto; }
+    .leftToRight, .RightToLeft, .zoom, .fadeUp{
+        transform: none;
+        opacity: 1;
+        transition: none;
+    }
+}
