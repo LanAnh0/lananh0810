@@ -13,8 +13,8 @@ html, body { margin: 0; padding: 0; }
 body { background: #d1d5db; }
 .page { width: 210mm; height: 297mm; overflow: hidden; margin: 24px auto; background: #ffffff; box-shadow: 0 2px 16px rgba(0,0,0,.18); }
 a { color: #000000; }
-ol { margin: 3px 0 0 0; padding-left: 20px; }
-li { margin-bottom: 1px; text-align: justify; padding-left: 2px; }
+ul { margin: 3px 0 0 0; padding-left: 20px; }
+li { margin-bottom: 1px; text-align: left; padding-left: 2px; }
 @media print {
   body { background: #ffffff; }
   .page { margin: 0; box-shadow: none; }
@@ -37,8 +37,56 @@ li { margin-bottom: 1px; text-align: justify; padding-left: 2px; }
 </div>
 
 <div style="margin-top: 14px">
-<div style="border-bottom: 1px solid #666666; padding-bottom: 1px"><h2 style="margin: 0; font-size: 17.33px; font-weight: 700; text-transform: uppercase">Mục tiêu nghề nghiệp</h2></div>
-<p style="margin: 5px 0 0 0; text-align: justify">Business Analyst với hơn 1 năm kinh nghiệm trong phần mềm POS cho bán lẻ và F&amp;B, kế toán hộ kinh doanh, tích hợp thanh toán ngân hàng và chữ ký số. Là BA duy nhất trong nhóm 5 người, tôi phụ trách 3 sản phẩm từ khảo sát đến go-live: đã viết hơn 1.000 test case, đưa 10 khách hàng vào vận hành và đào tạo hơn 100 người dùng. Nền tảng Khoa học Dữ liệu giúp tôi làm việc tốt với SQL, đọc hiểu luồng API của đối tác và tổ chức UAT từ đầu đến cuối.</p>
+<div style="border-bottom: 1px solid #666666; padding-bottom: 1px"><h2 style="margin: 0; font-size: 17.33px; font-weight: 700; text-transform: uppercase">Tóm tắt chuyên môn</h2></div>
+<p style="margin: 5px 0 0 0; text-align: left">Business Analyst với hơn 1 năm kinh nghiệm về phần mềm POS cho bán lẻ và F&amp;B, kế toán hộ kinh doanh, tích hợp thanh toán ngân hàng và chữ ký số. Là BA duy nhất trong nhóm 5 người, tôi phụ trách phân tích nghiệp vụ cho 3 dự án, đồng thời kiểm thử và hỗ trợ triển khai. Nền tảng Khoa học Dữ liệu giúp tôi làm việc với SQL và đọc hiểu tài liệu API của đối tác.</p>
+</div>
+
+<div style="margin-top: 12px">
+<div style="border-bottom: 1px solid #666666; padding-bottom: 1px"><h2 style="margin: 0; font-size: 17.33px; font-weight: 700; text-transform: uppercase">Kinh nghiệm làm việc</h2></div>
+
+<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 5px">
+<span style="font-size: 16px; font-weight: 700">Công ty KAS</span>
+<span>08/2025 - Nay</span>
+</div>
+<div style="font-style: italic">Business Analyst / QA</div>
+<div style="margin-top: 3px"><b>Dự án: Nền tảng POS cho bán lẻ và F&amp;B</b></div>
+<ul>
+<li>Phụ trách phân tích yêu cầu cho sản phẩm cốt lõi, từ khảo sát, đặc tả đến nghiệm thu và go-live.</li>
+<li>Đặc tả nghiệp vụ kho (nhập, xuất, chuyển kho, sản xuất và gia công theo định mức BOM) và khuyến mãi (voucher, flash sale, combo) với quy tắc cộng dồn, điều kiện áp dụng và tình huống biên khi thanh toán.</li>
+<li>Phân tích luồng tài chính - kế toán (sổ quỹ, công nợ, kế toán hộ kinh doanh); đặc tả thuế và hóa đơn điện tử xuất trực tiếp từ POS.</li>
+<li>Viết hơn 1.000 test case; kiểm thử chức năng và hồi quy trên staging, hỗ trợ UAT trước phát hành và kiểm tra chức năng sau triển khai trên production.</li>
+<li>Soạn hướng dẫn sử dụng, release note và tài liệu đào tạo; hỗ trợ go-live cho 10 khách hàng, đào tạo hơn 100 thành viên hợp tác xã.</li>
+</ul>
+<div style="margin-top: 5px"><b>Dự án: Tích hợp thanh toán VPBank cho Liên minh Hợp tác xã</b></div>
+<ul>
+<li>Mô hình hóa luồng thanh toán hai chiều giữa hợp tác xã và các hộ kinh doanh thành viên.</li>
+<li>Đề xuất luồng đối soát tự động giữa giao dịch tiền về và đơn hàng, tự cập nhật trạng thái đơn sang Đã thanh toán, nhằm giảm việc kiểm tra thủ công.</li>
+<li>Thiết kế luồng đăng ký mở tài khoản VPBank cho hộ kinh doanh, gắn mã giới thiệu của hợp tác xã; đặc tả việc bàn giao mã khách hàng và khóa khách hàng dùng để khởi tạo giao dịch và nhận thông báo biến động số dư.</li>
+</ul>
+<div style="margin-top: 5px"><b>Dự án: KSign - Chữ ký số và hợp đồng điện tử</b></div>
+<ul>
+<li>Phân tích luồng ký hợp đồng giữa hợp tác xã và thành viên; đặc tả xác thực thành viên qua OTP email và phương thức ký của hợp tác xã bằng USB token hoặc ký từ xa qua HSM.</li>
+<li>Kiểm thử toàn bộ hành trình ký: gửi lời mời, xác thực, đặt chữ ký, lưu trữ văn bản đã ký và audit log.</li>
+</ul>
+
+<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px">
+<span style="font-size: 16px; font-weight: 700">Tada Lab</span>
+<span>03/2025 - 06/2025</span>
+</div>
+<div style="font-style: italic">Thực tập sinh Product Owner</div>
+<ul>
+<li>Xây dựng và sắp xếp ưu tiên product backlog cho các dự án website và thương mại điện tử.</li>
+<li>Thu thập yêu cầu, soạn tài liệu nghiệp vụ và tổ chức UAT trước khi phát hành; theo dõi tiến độ qua biên bản họp và báo cáo định kỳ.</li>
+</ul>
+
+<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px">
+<span style="font-size: 16px; font-weight: 700">Viện IBT, Đại học Quốc gia TP. Hồ Chí Minh</span>
+<span>11/2024 - 01/2025</span>
+</div>
+<div style="font-style: italic">Thực tập sinh Data Analyst</div>
+<ul>
+<li>Phân tích hiệu quả và tiềm năng đầu tư của các công ty S&amp;P 500 từ báo cáo tài chính; xử lý dữ liệu bằng Python, áp dụng mô hình thống kê, dự báo và trình bày khuyến nghị đầu tư.</li>
+</ul>
 </div>
 
 <div style="margin-top: 12px">
@@ -51,60 +99,12 @@ li { margin-bottom: 1px; text-align: justify; padding-left: 2px; }
 </div>
 
 <div style="margin-top: 12px">
-<div style="border-bottom: 1px solid #666666; padding-bottom: 1px"><h2 style="margin: 0; font-size: 17.33px; font-weight: 700; text-transform: uppercase">Kinh nghiệm làm việc</h2></div>
-
-<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 5px">
-<span style="font-size: 16px; font-weight: 700">Công ty KAS</span>
-<span>08/2025 - Nay</span>
-</div>
-<div style="font-style: italic">Business Analyst / QA</div>
-<div style="margin-top: 3px"><b>Dự án: Nền tảng POS cho bán lẻ và F&amp;B</b></div>
-<ol>
-<li>Phụ trách yêu cầu cho sản phẩm cốt lõi, từ khảo sát, đặc tả đến nghiệm thu và go-live.</li>
-<li>Đặc tả nghiệp vụ kho (nhập, xuất, chuyển kho, sản xuất và gia công theo định mức BOM) và khuyến mãi (voucher, flash sale, combo) với quy tắc cộng dồn, điều kiện áp dụng và tình huống biên khi thanh toán.</li>
-<li>Phân tích luồng tài chính - kế toán (sổ quỹ, công nợ, kế toán hộ kinh doanh); đặc tả thuế và hóa đơn điện tử xuất trực tiếp từ POS.</li>
-<li>Viết hơn 1.000 test case; kiểm thử chức năng, hồi quy và UAT trên staging và production trước mỗi lần phát hành.</li>
-<li>Soạn hướng dẫn sử dụng, release note và tài liệu đào tạo; hỗ trợ go-live cho 10 khách hàng, đào tạo hơn 100 thành viên hợp tác xã.</li>
-</ol>
-<div style="margin-top: 5px"><b>Dự án: Tích hợp thanh toán VPBank cho Liên minh Hợp tác xã</b></div>
-<ol>
-<li>Mô hình hóa luồng thanh toán hai chiều giữa hợp tác xã và các hộ kinh doanh thành viên.</li>
-<li>Đề xuất đối soát tự động: giao dịch tiền về khớp với đơn hàng thì đơn tự chuyển sang Đã thanh toán, thay cho việc kiểm tra thủ công hằng ngày.</li>
-<li>Thiết kế luồng tạo hộ kinh doanh tự mở tài khoản VPBank gắn mã giới thiệu của hợp tác xã; đặc tả bàn giao mã khách hàng và khóa khách hàng để khởi tạo giao dịch, nhận thông báo biến động số dư.</li>
-</ol>
-<div style="margin-top: 5px"><b>Dự án: KSign - Chữ ký số và hợp đồng điện tử</b></div>
-<ol>
-<li>Phân tích luồng ký hợp đồng giữa hợp tác xã và thành viên; đặc tả hai mức xác thực: OTP email hai bước cho thành viên, USB token và ký từ xa qua HSM cho hợp tác xã.</li>
-<li>Kiểm thử toàn bộ hành trình ký: gửi lời mời, xác thực, đặt chữ ký, lưu trữ văn bản đã ký và audit log.</li>
-</ol>
-
-<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px">
-<span style="font-size: 16px; font-weight: 700">Tada Lab</span>
-<span>03/2025 - 06/2025</span>
-</div>
-<div style="font-style: italic">Thực tập sinh Product Owner</div>
-<ol>
-<li>Xây dựng và sắp xếp ưu tiên product backlog cho các dự án website và thương mại điện tử.</li>
-<li>Thu thập yêu cầu, soạn tài liệu nghiệp vụ và tổ chức UAT trước khi phát hành; theo dõi tiến độ qua biên bản họp và báo cáo định kỳ.</li>
-</ol>
-
-<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px">
-<span style="font-size: 16px; font-weight: 700">Viện IBT, Đại học Quốc gia TP. Hồ Chí Minh</span>
-<span>11/2024 - 01/2025</span>
-</div>
-<div style="font-style: italic">Thực tập sinh Data Analyst</div>
-<ol>
-<li>Phân tích hiệu quả và tiềm năng đầu tư của các công ty S&amp;P 500 từ báo cáo tài chính; xử lý dữ liệu bằng Python, áp dụng mô hình thống kê, dự báo và trình bày khuyến nghị đầu tư.</li>
-</ol>
-</div>
-
-<div style="margin-top: 12px">
 <div style="border-bottom: 1px solid #666666; padding-bottom: 1px"><h2 style="margin: 0; font-size: 17.33px; font-weight: 700; text-transform: uppercase">Kỹ năng</h2></div>
 <div style="display: flex; flex-direction: column; gap: 3px; margin-top: 5px">
 <div><b>Phân tích nghiệp vụ:</b> Khơi gợi yêu cầu · As-Is / To-Be · BRD, SRS, user story · Quy tắc nghiệp vụ, tiêu chí chấp nhận · Phân tích API bên thứ ba</div>
 <div><b>Kiểm thử &amp; triển khai:</b> Thiết kế test case · Kiểm thử chức năng, hồi quy · UAT · Hướng dẫn sử dụng, đào tạo · Hỗ trợ go-live</div>
-<div><b>Công cụ:</b> Jira · Figma · Draw.io · Postman · SQL · Python · Power BI · Excel · Agile / Scrum · ChatGPT · NotebookLM</div>
-<div><b>Lĩnh vực:</b> POS, bán lẻ, F&amp;B · Kho, BOM · Khuyến mãi · Kế toán, công nợ · Hóa đơn điện tử · Cổng thanh toán · Chữ ký số</div>
+<div><b>Công cụ:</b> Jira · Figma · Draw.io · Postman · SQL · Python · Power BI · Excel</div>
+<div><b>Phương pháp làm việc:</b> Agile / Scrum</div>
 <div><b>Ngoại ngữ:</b> Tiếng Anh - Trung cấp</div>
 </div>
 </div>

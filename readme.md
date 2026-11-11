@@ -17,19 +17,22 @@ npx serve .
 | `index.html` | Toàn bộ các mục: trang đầu, giới thiệu, cách làm việc, kinh nghiệm, dự án, kỹ năng, liên hệ |
 | `i18n.js` | Bản tiếng Anh của mọi đoạn chữ và nút chuyển VI / EN |
 | `app.js` | Dữ liệu kỹ năng (hai ngôn ngữ), lọc dự án, hiệu ứng khi cuộn, bộ đếm số liệu, form liên hệ |
+| `work3d.js` | Mục Dự án dạng quầy tạp hóa 3D (three.js): mỗi dự án là một gian hàng, rê chuột vào thì camera tiến vào gian, bấm thì mở thẻ chi tiết |
 | `style.css` | Kiểu chung, nút, nút chuyển ngôn ngữ, các class hiệu ứng (`leftToRight`, `RightToLeft`, `zoom`, `fadeUp`) |
 | `assets/css/*.css` | Kiểu riêng cho từng mục; `flow.css` cho sơ đồ luồng; `decor.css` cho icon trang trí |
 | `img/avatar.jpg` | Ảnh đại diện |
 | `img/favicon.svg` | Icon tab trình duyệt (sơ đồ luồng) |
 | `cv/` | CV tiếng Việt, tiếng Anh và portfolio bản in (mở rồi Ctrl + P để lưu PDF) |
+| `new-cv/` | CV PDF mới đang gắn trên trang: bản Business Analyst và bản QA / QC |
 
 ## Hiệu ứng
 
+- Mục Dự án là một quầy tạp hóa 3D (three.js r128 từ cdnjs): mái hiên sọc hồng trắng với dây đèn, bảng tên tiệm, và mỗi dự án là một gian hàng gồm bảng hiệu, ba tầng kệ bày hàng và quầy in số thứ tự. Rê chuột vào gian nào thì camera tiến vào gian đó và hàng trên kệ nhảy nhẹ; rời chuột thì lùi ra nhìn cả quầy. Bấm vào gian (hoặc Tab tới rồi Enter, hoặc chạm trên điện thoại) thì camera bay sát bảng hiệu rồi mở thẻ case study toàn màn hình, Esc hoặc nút X để quay ra. Lọc bỏ dự án nào thì gian đó kéo cửa cuốn xuống. Chữ trên bảng hiệu lấy từ thẻ case study nên đổi VI / EN là vẽ lại. Màn hình hẹp đứng sẵn trước một gian thay vì nhìn cả quầy. Trình duyệt không có WebGL thì mục này hiện danh sách thẻ như cũ. Kiểu nằm ở `assets/css/work3d.css`.
 - Icon trang trí liên quan tới BA ở mọi mục, di chuyển theo chuột (Parallax.js). Mục dự án dùng icon theo từng dự án: POS ở phần trên, fintech ở giữa, chữ ký số ở dưới. Màn hình dưới 1024px chỉ giữ icon ở trang đầu.
-- Dòng "Tôi là Business Analyst" gõ chữ với con trỏ nhấp nháy.
+- Dòng "Tôi là Business Analyst & QC" gõ chữ với con trỏ nhấp nháy.
 - Phần tử có class `onScroll` trượt vào hoặc phóng to khi cuộn tới.
 - Số liệu ở mục Giới thiệu đếm từ 0 khi xuất hiện.
-- Rê chuột: nút phóng to, thẻ nhích lên, icon menu đổi vàng, kỹ năng từ xám sang màu.
+- Rê chuột: nút phóng to, thẻ nhích lên, icon menu đổi vàng, chip kỹ năng phóng nhẹ (chip luôn có màu theo nhóm; mục Kỹ năng gồm hai thẻ vai trò BA, QA / QC và hai thẻ gọn Công cụ, Lĩnh vực).
 - Người dùng bật "giảm chuyển động" trong hệ điều hành sẽ không thấy hiệu ứng.
 
 ## Sửa nội dung

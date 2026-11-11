@@ -1,0 +1,168 @@
+/* Mục Dự án dạng 3D (work3d.js). Lớp .is-3d chỉ được thêm khi trình duyệt chạy được WebGL;
+   không có thì trang hiện danh sách thẻ case study như cũ. */
+
+.work3d{
+    display: none;
+    margin-top: 24px;
+}
+
+.is-3d .work3d{
+    display: block;
+}
+
+.work3d__canvas{
+    display: block;
+    width: 100%;
+    height: 520px;
+    touch-action: pan-y;
+}
+
+.work3d__hint{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 4px;
+    font-size: 14px;
+    color: #6E6B8F;
+}
+
+.work3d__hint i{
+    font-size: 18px;
+    color: #D92D42;
+}
+
+/* Nút cho bàn phím và trình đọc màn hình: ẩn, chỉ hiện khi được focus */
+.work3d__list{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.work3d__list button{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: none;
+    background: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    color: #454360;
+    cursor: pointer;
+}
+
+.work3d__list button:focus-visible{
+    position: static;
+    width: auto;
+    height: auto;
+    clip: auto;
+    padding: 8px 18px;
+    border-radius: 60px;
+    box-shadow: 0px 5px 20px 0px rgb(69 67 96 / 15%);
+    outline: 3px solid #FFD15C;
+    outline-offset: 2px;
+}
+
+/* Danh sách thẻ gốc chuyển vào hộp thoại chi tiết */
+.work-detail{
+    --tint: #ECECFC;
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    background: var(--tint);
+    opacity: 0;
+    transition: opacity .35s ease-out;
+}
+
+.work-detail[hidden]{
+    display: none;
+}
+
+.work-detail.is-open{
+    opacity: 1;
+}
+
+.work-detail__scroll{
+    height: 100%;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 80px 24px 60px;
+}
+
+.work-detail .recentWork__container{
+    max-width: 1080px;
+    margin: 0 auto;
+    transform: scale(.96) translateY(24px);
+    transition: transform .45s cubic-bezier(.2, .7, .2, 1);
+}
+
+.work-detail.is-open .recentWork__container{
+    transform: none;
+}
+
+.work-detail .case-card:not(.is-active){
+    display: none;
+}
+
+.work-detail .case-card{
+    box-shadow: 0px 20px 60px 0px rgb(69 67 96 / 18%);
+}
+
+.work-detail__close{
+    position: fixed;
+    top: 20px;
+    right: 24px;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: #fff;
+    color: #454360;
+    font-size: 30px;
+    cursor: pointer;
+    box-shadow: 0px 5px 20px 0px rgb(69 67 96 / 15%);
+    transition: all .3s ease-in-out;
+}
+
+.work-detail__close:hover{
+    transform: scale(1.08) rotate(90deg);
+    color: #D92D42;
+}
+
+.work-detail__close:focus-visible{
+    outline: 3px solid #FFD15C;
+    outline-offset: 3px;
+}
+
+/* Khóa cuộn trang phía sau khi đang xem chi tiết */
+.work-detail-lock,
+.work-detail-lock body{
+    overflow: hidden;
+}
+
+@media only screen and (max-width: 767px){
+    .work-detail__scroll{
+        padding: 72px 12px 40px;
+    }
+    .work-detail__close{
+        top: 12px;
+        right: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .work-detail,
+    .work-detail .recentWork__container{
+        transition: none;
+        transform: none;
+    }
+}

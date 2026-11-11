@@ -13,62 +13,134 @@ const listElementCount = $$('.counter');
 
 // Mỗi chữ có bản tiếng Việt [0] và tiếng Anh [1]
 const app = {
+    // Hai thẻ vai trò (BA, QA / QC) nằm hàng trên; công cụ và lĩnh vực là thẻ gọn ở hàng dưới
     skills: [
         {
             group: ['Phân tích nghiệp vụ', 'Business analysis'],
+            role: ['Business Analyst', 'Business Analyst'],
+            icon: 'bx-sitemap',
             color: 'purple',
-            items: [
-                ['Khơi gợi, làm rõ yêu cầu', 'Requirement elicitation'],
-                ['As-Is / To-Be', 'As-Is / To-Be'],
-                ['BRD, SRS, user story', 'BRD, SRS, user stories'],
-                ['Quy tắc nghiệp vụ', 'Business rules'],
-                ['Tiêu chí chấp nhận', 'Acceptance criteria'],
-                ['Luồng quy trình, dữ liệu', 'Process and data flows'],
-                ['Phân tích API bên thứ ba', 'Third-party API analysis'],
+            sections: [
+                {
+                    title: ['Khơi gợi yêu cầu', 'Elicitation'],
+                    items: [
+                        ['Khơi gợi, làm rõ yêu cầu', 'Requirement elicitation'],
+                        ['As-Is / To-Be', 'As-Is / To-Be'],
+                    ],
+                },
+                {
+                    title: ['Đặc tả', 'Specification'],
+                    items: [
+                        ['BRD, SRS, user story', 'BRD, SRS, user stories'],
+                        ['Quy tắc nghiệp vụ', 'Business rules'],
+                        ['Tiêu chí chấp nhận', 'Acceptance criteria'],
+                    ],
+                },
+                {
+                    title: ['Mô hình hóa', 'Modelling'],
+                    items: [
+                        ['Luồng quy trình, dữ liệu', 'Process and data flows'],
+                        ['Phân tích API bên thứ ba', 'Third-party API analysis'],
+                    ],
+                },
             ],
         },
         {
-            group: ['Kiểm thử & triển khai', 'QA & rollout'],
+            group: ['QA / QC & triển khai', 'QA / QC & rollout'],
+            role: ['Kiểm thử thủ công · 1.000+ test case', 'Manual testing · 1,000+ test cases'],
+            icon: 'bx-check-shield',
             color: 'pink',
-            items: [
-                ['Thiết kế test case', 'Test case design'],
-                ['Theo dõi lỗi', 'Defect tracking'],
-                ['Kiểm thử chức năng, hồi quy', 'Functional, regression testing'],
-                ['UAT staging, production', 'UAT on staging, production'],
-                ['Hướng dẫn sử dụng', 'User guides'],
-                ['Đào tạo khách hàng', 'Customer training'],
-                ['Hỗ trợ go-live', 'Go-live support'],
+            sections: [
+                {
+                    title: ['Thiết kế test', 'Test design'],
+                    items: [
+                        ['Thiết kế test case', 'Test case design'],
+                        ['Phân vùng tương đương', 'Equivalence'],
+                        ['Giá trị biên', 'Boundary'],
+                        ['Bảng quyết định', 'Decision table'],
+                    ],
+                },
+                {
+                    title: ['Thực thi & theo dõi lỗi', 'Execution & defects'],
+                    items: [
+                        ['Chức năng, hồi quy', 'Functional, regression'],
+                        ['Smoke / Sanity', 'Smoke / Sanity'],
+                        ['UAT', 'UAT'],
+                        ['Kiểm thử khám phá', 'Exploratory'],
+                        ['Báo lỗi, kiểm thử lại', 'Defect report, retest'],
+                        ['Đối chiếu SQL', 'SQL data checks'],
+                    ],
+                },
+                {
+                    title: ['Triển khai', 'Rollout'],
+                    items: [
+                        ['Hướng dẫn sử dụng', 'User guides'],
+                        ['Đào tạo, go-live', 'Training, go-live'],
+                    ],
+                },
             ],
         },
         {
             group: ['Công cụ', 'Tools'],
             color: 'yellow',
-            items: [
-                ['Jira', 'Jira'],
-                ['Figma', 'Figma'],
-                ['Draw.io', 'Draw.io'],
-                ['Postman', 'Postman'],
-                ['SQL', 'SQL'],
-                ['Python', 'Python'],
-                ['Power BI', 'Power BI'],
-                ['Excel', 'Excel'],
-                ['Agile / Scrum', 'Agile / Scrum'],
-                ['ChatGPT', 'ChatGPT'],
-                ['NotebookLM', 'NotebookLM'],
+            compact: true,
+            sections: [
+                {
+                    title: ['Quản lý', 'Management'],
+                    items: [
+                        ['Jira', 'Jira'],
+                        ['Agile / Scrum', 'Agile / Scrum'],
+                        ['Figma', 'Figma'],
+                        ['Draw.io', 'Draw.io'],
+                    ],
+                },
+                {
+                    title: ['Dữ liệu, API', 'Data, API'],
+                    items: [
+                        ['SQL', 'SQL'],
+                        ['Postman', 'Postman'],
+                        ['Python', 'Python'],
+                        ['Power BI', 'Power BI'],
+                        ['Excel', 'Excel'],
+                    ],
+                },
+                {
+                    title: ['AI', 'AI'],
+                    items: [
+                        ['ChatGPT', 'ChatGPT'],
+                        ['NotebookLM', 'NotebookLM'],
+                    ],
+                },
             ],
         },
         {
             group: ['Lĩnh vực', 'Domains'],
             color: 'teal',
-            items: [
-                ['POS, bán lẻ', 'POS, retail'],
-                ['F&B', 'F&B'],
-                ['Kho, định mức BOM', 'Inventory, BOM'],
-                ['Khuyến mãi', 'Promotions'],
-                ['Kế toán, công nợ', 'Accounting, receivables'],
-                ['Hóa đơn điện tử, thuế', 'E-invoicing, tax'],
-                ['Cổng thanh toán', 'Payment gateway'],
-                ['Chữ ký số, HSM', 'Digital signature, HSM'],
+            compact: true,
+            sections: [
+                {
+                    title: ['Bán hàng', 'Sales'],
+                    items: [
+                        ['POS, bán lẻ', 'POS, retail'],
+                        ['F&B', 'F&B'],
+                        ['Khuyến mãi', 'Promotions'],
+                        ['Kho, định mức BOM', 'Inventory, BOM'],
+                    ],
+                },
+                {
+                    title: ['Tài chính', 'Finance'],
+                    items: [
+                        ['Kế toán, công nợ', 'Accounting, receivables'],
+                        ['Hóa đơn điện tử, thuế', 'E-invoicing, tax'],
+                        ['Cổng thanh toán', 'Payment gateway'],
+                    ],
+                },
+                {
+                    title: ['Bảo mật', 'Security'],
+                    items: [
+                        ['Chữ ký số, HSM', 'Digital signature, HSM'],
+                    ],
+                },
             ],
         },
     ],
@@ -81,17 +153,40 @@ const app = {
         return text.replace(/&/g, '&amp;').replace(/</g, '&lt;');
     },
 
-    // render skills
+    // render skills: mỗi thẻ gồm tiêu đề (kèm icon, vai trò nếu có) và các nhóm nhỏ, mỗi nhóm một dãy chip
     renderSkills: function (skills) {
         const l = this.langIndex();
         const htmls = skills.map((skill, index) => {
-            const chips = skill.items
-                .map((item) => `<li class="skill__chip">${this.escape(item[l])}</li>`)
+            const sections = skill.sections
+                .map((section) => {
+                    const chips = section.items
+                        .map((item) => `<li class="skill__chip">${this.escape(item[l])}</li>`)
+                        .join('');
+                    return `
+                        <div class="skill__section">
+                            <p class="skill__sub">${this.escape(section.title[l])}</p>
+                            <ul>${chips}</ul>
+                        </div>
+                    `;
+                })
                 .join('');
+            const icon = skill.icon
+                ? `<span class="skill__icon"><i class='bx ${skill.icon}' aria-hidden="true"></i></span>`
+                : '';
+            const role = skill.role
+                ? `<p class="skill__role">${this.escape(skill.role[l])}</p>`
+                : '';
+            const variant = skill.compact ? 'skill__group--compact' : 'skill__group--role';
             return `
-                <div class="skill__group skill__group--${skill.color} zoom onScroll" data-index="${index}">
-                    <h3>${this.escape(skill.group[l])}</h3>
-                    <ul>${chips}</ul>
+                <div class="skill__group skill__group--${skill.color} ${variant} zoom onScroll" data-index="${index}">
+                    <div class="skill__head">
+                        ${icon}
+                        <div>
+                            <h3>${this.escape(skill.group[l])}</h3>
+                            ${role}
+                        </div>
+                    </div>
+                    ${sections}
                 </div>
             `;
         });

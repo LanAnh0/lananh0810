@@ -1,20 +1,84 @@
+/* Hàng trên: hai thẻ vai trò (BA, QA / QC); hàng dưới: hai thẻ gọn (công cụ, lĩnh vực) */
 .technologies__container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
-    margin-top: 40px;
+    margin-top: 32px;
 }
 
 .skill__group{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
     background: #fff;
     border-radius: 20px;
-    padding: 26px;
+    padding: 28px;
     box-shadow: 0px 5px 20px 0px rgb(69 67 96 / 10%);
 }
 
+.skill__group--role{
+    border-top: 4px solid var(--accent);
+}
+
+.skill__group--compact{
+    gap: 12px;
+    padding: 24px 28px;
+}
+
+.skill__head{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.skill__icon{
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: var(--chip-bg);
+    color: var(--title);
+    font-size: 24px;
+}
+
 .skill__group h3{
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--title);
+}
+
+.skill__group--compact h3{
     font-size: 18px;
-    margin-bottom: 14px;
+}
+
+.skill__role{
+    margin-top: 2px;
+    font-size: 13px;
+    color: #6E6B8F;
+}
+
+.skill__sub{
+    margin-bottom: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #6E6B8F;
+}
+
+/* Thẻ gọn: tên nhóm bên trái, chip bên phải */
+.skill__group--compact .skill__section{
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+}
+
+.skill__group--compact .skill__sub{
+    margin: 7px 0 0;
 }
 
 .skill__group ul{
@@ -24,40 +88,50 @@
     gap: 8px;
 }
 
-/* Giống hiệu ứng logo bản gốc: xám khi đứng yên, có màu khi rê chuột */
 .skill__chip{
     border-radius: 60px;
-    padding: 4px 12px;
+    padding: 6px 14px;
     font-size: 13px;
     font-weight: 500;
-    background: #EEEEF4;
-    color: #4A4860;
-    transition: all .5s ease-in-out;
-}
-
-.skill__group:hover .skill__chip,
-.skill__chip:hover{
+    line-height: 20px;
+    white-space: nowrap;
     background: var(--chip-bg);
     color: var(--chip-fg);
+    transition: transform .3s ease-in-out;
 }
 
 .skill__chip:hover{
     transform: scale(1.05);
 }
 
-.skill__group--purple{ --chip-bg: #ECECFC; --chip-fg: #3B3B9E; }
-.skill__group--purple h3{ color: #4B4BC8; }
-.skill__group--pink{ --chip-bg: #FFE4E8; --chip-fg: #9F1239; }
-.skill__group--pink h3{ color: #B3172A; }
-.skill__group--yellow{ --chip-bg: #FEF5CF; --chip-fg: #4A3B00; }
-.skill__group--yellow h3{ color: #6B5300; }
-.skill__group--teal{ --chip-bg: #DDF8F1; --chip-fg: #0B5A48; }
-.skill__group--teal h3{ color: #11765F; }
+.skill__group--purple{ --chip-bg: #ECECFC; --chip-fg: #3B3B9E; --title: #4B4BC8; --accent: #5B5BD6; }
+.skill__group--pink{ --chip-bg: #FFE4E8; --chip-fg: #9F1239; --title: #B3172A; --accent: #D92D42; }
+.skill__group--yellow{ --chip-bg: #FEF5CF; --chip-fg: #4A3B00; --title: #6B5300; --accent: #B8960A; }
+.skill__group--teal{ --chip-bg: #DDF8F1; --chip-fg: #0B5A48; --title: #11765F; --accent: #11765F; }
 
-/* Màn hình cảm ứng không có hover: hiện màu luôn */
-@media (hover: none){
+@media (max-width: 860px){
+    .technologies__container{
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .skill__group{
+        padding: 22px 20px;
+    }
+}
+
+/* Màn hình hẹp: tên nhóm nằm trên dãy chip */
+@media (max-width: 480px){
+    .skill__group--compact .skill__section{
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .skill__group--compact .skill__sub{
+        margin: 0;
+    }
+
     .skill__chip{
-        background: var(--chip-bg);
-        color: var(--chip-fg);
+        padding: 6px 12px;
     }
 }

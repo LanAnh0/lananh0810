@@ -13,8 +13,8 @@ html, body { margin: 0; padding: 0; }
 body { background: #d1d5db; }
 .page { width: 210mm; height: 297mm; overflow: hidden; margin: 24px auto; background: #ffffff; box-shadow: 0 2px 16px rgba(0,0,0,.18); }
 a { color: #000000; }
-ol { margin: 3px 0 0 0; padding-left: 20px; }
-li { margin-bottom: 1px; text-align: justify; padding-left: 2px; }
+ul { margin: 3px 0 0 0; padding-left: 20px; }
+li { margin-bottom: 1px; text-align: left; padding-left: 2px; }
 @media print {
   body { background: #ffffff; }
   .page { margin: 0; box-shadow: none; }
@@ -38,7 +38,55 @@ li { margin-bottom: 1px; text-align: justify; padding-left: 2px; }
 
 <div style="margin-top: 14px">
 <div style="border-bottom: 1px solid #666666; padding-bottom: 1px"><h2 style="margin: 0; font-size: 17.33px; font-weight: 700; text-transform: uppercase">Summary</h2></div>
-<p style="margin: 5px 0 0 0; text-align: justify">Business Analyst with over a year of experience in POS software for retail and F&amp;B, accounting for household businesses, bank payment integration and digital signing. As the only BA in a team of five, I own three products from discovery through go-live: wrote 1,000+ test cases, brought 10 customers live and trained 100+ users. A Data Science background lets me work with SQL, read partner API flows and run UAT end to end.</p>
+<p style="margin: 5px 0 0 0; text-align: left">Business Analyst with over a year of experience in retail and F&amp;B POS software, household-business accounting, bank payment integration and digital signing. As the only BA in a five-person team, I handle business analysis across three projects, alongside testing and go-live support. A Data Science background helps me work with SQL and partner API documentation.</p>
+</div>
+
+<div style="margin-top: 12px">
+<div style="border-bottom: 1px solid #666666; padding-bottom: 1px"><h2 style="margin: 0; font-size: 17.33px; font-weight: 700; text-transform: uppercase">Work experience</h2></div>
+
+<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 5px">
+<span style="font-size: 16px; font-weight: 700">KAS Company</span>
+<span>08/2025 - Present</span>
+</div>
+<div style="font-style: italic">Business Analyst / QA</div>
+<div style="margin-top: 3px"><b>Project: POS platform for retail and F&amp;B</b></div>
+<ul>
+<li>Handle requirements analysis for the core product, from discovery and specification through acceptance and go-live.</li>
+<li>Specify inventory operations (goods receipt and issue, warehouse transfers, BOM-based production and subcontracting) and promotions (vouchers, flash sales, combos) with stacking rules, eligibility conditions and checkout edge cases.</li>
+<li>Analyse finance and accounting flows (cash book, debt management, household-business accounting); specify tax and e-invoicing issued straight from the POS.</li>
+<li>Wrote 1,000+ test cases. Perform functional and regression testing on staging, support UAT before release and verify functionality after deployment to production.</li>
+<li>Produce user guides, release notes and training material. Supported go-live for 10 customers and trained 100+ cooperative members.</li>
+</ul>
+<div style="margin-top: 5px"><b>Project: VPBank payment integration for a Cooperative Alliance</b></div>
+<ul>
+<li>Mapped the two-way payment flow between the cooperative and its member household businesses.</li>
+<li>Proposed an automatic reconciliation flow that matches incoming transactions to orders and automatically updates the order status to Paid, to reduce manual checks.</li>
+<li>Designed the VPBank account-registration flow for household businesses, linked to the cooperative's referral code; specified the handover of the customer code and customer key used to initiate transactions and receive balance-change notifications.</li>
+</ul>
+<div style="margin-top: 5px"><b>Project: KSign - Digital signature and e-contracts</b></div>
+<ul>
+<li>Analysed the cooperative–member contract signing flow; specified email OTP authentication for members and the cooperative's signing methods: USB token or remote HSM signing.</li>
+<li>Tested the full signing journey: invitation, authentication, signature placement, signed-document storage and audit log.</li>
+</ul>
+
+<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px">
+<span style="font-size: 16px; font-weight: 700">Tada Lab</span>
+<span>03/2025 - 06/2025</span>
+</div>
+<div style="font-style: italic">Product Owner Intern</div>
+<ul>
+<li>Built and prioritised the product backlog for website and e-commerce projects.</li>
+<li>Gathered requirements, wrote business documents and ran UAT before each release; tracked progress through meeting minutes and regular reports.</li>
+</ul>
+
+<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px">
+<span style="font-size: 16px; font-weight: 700">IBT, Vietnam National University HCMC</span>
+<span>11/2024 - 01/2025</span>
+</div>
+<div style="font-style: italic">Data Analyst Intern</div>
+<ul>
+<li>Analysed the performance and investment potential of S&amp;P 500 companies from financial statements; cleaned data with Python, applied statistical and forecasting models and presented investment recommendations.</li>
+</ul>
 </div>
 
 <div style="margin-top: 12px">
@@ -51,60 +99,12 @@ li { margin-bottom: 1px; text-align: justify; padding-left: 2px; }
 </div>
 
 <div style="margin-top: 12px">
-<div style="border-bottom: 1px solid #666666; padding-bottom: 1px"><h2 style="margin: 0; font-size: 17.33px; font-weight: 700; text-transform: uppercase">Work experience</h2></div>
-
-<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 5px">
-<span style="font-size: 16px; font-weight: 700">KAS Company</span>
-<span>08/2025 - Present</span>
-</div>
-<div style="font-style: italic">Business Analyst / QA</div>
-<div style="margin-top: 3px"><b>Project: POS platform for retail and F&amp;B</b></div>
-<ol>
-<li>Own requirements for the core product, from discovery and specification through acceptance and go-live.</li>
-<li>Specify inventory operations (goods receipt and issue, warehouse transfers, BOM-based production and subcontracting) and promotions (vouchers, flash sales, combos) with stacking rules, eligibility conditions and checkout edge cases.</li>
-<li>Analyse finance and accounting flows (cash book, receivables, household-business accounting); specify tax and e-invoicing issued straight from the POS.</li>
-<li>Wrote 1,000+ test cases; ran functional, regression and UAT cycles on staging and production before every release.</li>
-<li>Produce user guides, release notes and training material; supported go-live for 10 customers and trained 100+ cooperative members.</li>
-</ol>
-<div style="margin-top: 5px"><b>Project: VPBank payment integration for a Cooperative Alliance</b></div>
-<ol>
-<li>Mapped the two-way payment flow between the cooperative and its member household businesses.</li>
-<li>Proposed automatic reconciliation: when an incoming transaction matches an order, the order moves to Paid on its own, replacing the daily manual check.</li>
-<li>Designed onboarding that auto-opens a VPBank account with the cooperative's referral code; specified the customer code and key handover used for transactions and balance-change notifications.</li>
-</ol>
-<div style="margin-top: 5px"><b>Project: KSign - Digital signature and e-contracts</b></div>
-<ol>
-<li>Analysed the cooperative–member signing flow; specified two authentication levels: two-step email OTP for members, USB token and remote HSM signing for the cooperative.</li>
-<li>Tested the full signing journey: invitation, authentication, signature placement, signed-document storage and audit log.</li>
-</ol>
-
-<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px">
-<span style="font-size: 16px; font-weight: 700">Tada Lab</span>
-<span>03/2025 - 06/2025</span>
-</div>
-<div style="font-style: italic">Product Owner Intern</div>
-<ol>
-<li>Built and prioritised the product backlog for website and e-commerce projects.</li>
-<li>Gathered requirements, wrote business documents and ran UAT before each release.</li>
-</ol>
-
-<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px">
-<span style="font-size: 16px; font-weight: 700">IBT, Vietnam National University HCMC</span>
-<span>11/2024 - 01/2025</span>
-</div>
-<div style="font-style: italic">Data Analyst Intern</div>
-<ol>
-<li>Analysed the performance and investment potential of S&amp;P 500 companies from financial statements; cleaned data with Python, applied statistical and forecasting models and presented investment recommendations.</li>
-</ol>
-</div>
-
-<div style="margin-top: 12px">
 <div style="border-bottom: 1px solid #666666; padding-bottom: 1px"><h2 style="margin: 0; font-size: 17.33px; font-weight: 700; text-transform: uppercase">Skills</h2></div>
 <div style="display: flex; flex-direction: column; gap: 3px; margin-top: 5px">
 <div><b>Business analysis:</b> Requirement elicitation · As-Is / To-Be mapping · BRD, SRS, user stories · Business rules, acceptance criteria · Third-party API flow analysis</div>
 <div><b>QA &amp; rollout:</b> Test case design · Functional and regression testing · UAT · User guides and training · Go-live support</div>
-<div><b>Tools:</b> Jira · Figma · Draw.io · Postman · SQL · Python · Power BI · Excel · Agile / Scrum · ChatGPT · NotebookLM</div>
-<div><b>Domains:</b> POS, retail, F&amp;B · Inventory, BOM · Promotions · Accounting · E-invoicing · Payment gateway · Digital signature</div>
+<div><b>Tools:</b> Jira · Figma · Draw.io · Postman · SQL · Python · Power BI · Excel</div>
+<div><b>Methodology:</b> Agile / Scrum</div>
 <div><b>Languages:</b> Vietnamese (native) · English (intermediate)</div>
 </div>
 </div>

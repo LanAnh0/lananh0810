@@ -83,8 +83,16 @@
 .about__buttons{
     display: flex;
     flex-wrap: wrap;
-    gap: 0 12px;
-    margin-top: 10px;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* Hai nút CV gọn lại để vừa một dòng trong cột giới thiệu */
+.about__buttons .button{
+    margin-top: 0;
+    padding: 10px 20px;
+    font-size: 15px;
+    white-space: nowrap;
 }
 
 .about__highlights{
