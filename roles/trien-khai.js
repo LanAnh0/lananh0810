@@ -8,7 +8,7 @@ var ROLE = {
     description: 'Portfolio của Phạm Tấn Lan Anh, Chuyên viên Triển khai Phần mềm: triển khai cho 10 khách hàng, đào tạo hơn 100 người dùng phần mềm POS, thanh toán ngân hàng, chữ ký số.',
     cv: { vi: './new-cv/CV-Pham-Tan-Lan-Anh-Trien-khai-VI.pdf', en: './new-cv/CV-Pham-Tan-Lan-Anh-Implementation-EN.pdf' },
     vi: {
-        'hero.typing': 'Tôi là <b>Chuyên viên Triển khai</b>',
+        'hero.typing': 'Tôi <b>triển khai phần mềm</b>',
         'hero.tagline': 'Tôi đưa phần mềm POS, kế toán, thanh toán ngân hàng và chữ ký số vào vận hành thực tế: khảo sát nhu cầu, đào tạo người dùng, soạn tài liệu dễ hiểu và đồng hành đến khi khách hàng tự tin sử dụng.',
         'social.cv': 'Xem CV Chuyên viên Triển khai Phần mềm',
         'about.p1': 'Xin chào, tôi là <b>Lan Anh</b>, chuyên viên triển khai với hơn 1 năm kinh nghiệm đưa phần mềm POS cho bán lẻ và F&amp;B, kế toán hộ kinh doanh, thanh toán ngân hàng và chữ ký số vào sử dụng thực tế.',

@@ -13,6 +13,7 @@ const I18N = {
         'nav.label': 'Navigation',
         'role.label': 'Portfolio by role',
         'role.impl': 'Implementation',
+        'role.support': 'B2B Support',
         'nav.home': 'Home',
         'nav.about': 'About',
         'nav.services': 'How I work',

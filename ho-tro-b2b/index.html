@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<!-- File sinh tự động từ index.html và roles/ho-tro-b2b.js bằng: node tools/build-roles.js. Đừng sửa trực tiếp. -->
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio của Phạm Tấn Lan Anh, Chuyên viên Hỗ trợ Khách hàng B2B: hỗ trợ go-live cho 10 khách hàng doanh nghiệp, đào tạo hơn 100 người dùng phần mềm POS, thanh toán ngân hàng, chữ ký số.">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml" />
+    <link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.5.5/css/simple-line-icons.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="../assets/css/home.css">
+    <link rel="stylesheet" href="../assets/css/about.css">
+    <link rel="stylesheet" href="../assets/css/services.css">
+    <link rel="stylesheet" href="../assets/css/experience.css">
+    <link rel="stylesheet" href="../assets/css/recentWork.css">
+    <link rel="stylesheet" href="../assets/css/flow.css">
+    <link rel="stylesheet" href="../assets/css/work3d.css">
+    <link rel="stylesheet" href="../assets/css/skill.css">
+    <link rel="stylesheet" href="../assets/css/touch.css">
+    <link rel="stylesheet" href="../assets/css/decor.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/parallax/3.1.0/parallax.min.js"></script>
+
+    <title>Phạm Tấn Lan Anh · Chuyên viên Hỗ trợ Khách hàng B2B</title>
+</head>
+<body>
+    <!-- Đầu mũi tên dùng chung cho các sơ đồ -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+        <defs>
+            <marker id="ah-gray" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#6E6B8F"/></marker>
+            <marker id="ah-purple" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#5B5BD6"/></marker>
+            <marker id="ah-pink" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#D92D42"/></marker>
+            <marker id="ah-gold" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#B8960A"/></marker>
+            <marker id="ah-teal" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#11765F"/></marker>
+        </defs>
+    </svg>
+
+    <!-- Chuyển ngôn ngữ: chữ tiếng Anh nằm trong i18n.js, tiếng Việt là nội dung gốc của trang -->
+    <div class="lang-switch" role="group" aria-label="Ngôn ngữ / Language">
+        <button type="button" class="lang-switch__btn is-active" data-lang="vi" aria-pressed="true" title="Tiếng Việt">VI</button>
+        <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false" title="English">EN</button>
+    </div>
+
+    <!-- Portfolio theo vị trí: trang gốc là BA; tester/ và trien-khai/ được sinh từ trang này bằng tools/build-roles.js -->
+    <nav class="role-switch" aria-label="Portfolio theo vị trí" data-i18n-aria="role.label">
+        <a href="../" class="role-switch__link" data-role="ba">BA</a>
+        <a href="../tester/" class="role-switch__link" data-role="tester">Tester</a>
+        <a href="../trien-khai/" class="role-switch__link" data-role="trien-khai" data-i18n="role.impl">Triển khai</a>
+        <a href="../ho-tro-b2b/" class="role-switch__link is-active" data-role="ho-tro-b2b" data-i18n="role.support" aria-current="page">Hỗ trợ B2B</a>
+    </nav>
+
+    <div class="container">
+        <nav class="navbar" aria-label="Điều hướng" data-i18n-aria="nav.label">
+            <img src="../img/avatar.jpg" alt="Phạm Tấn Lan Anh" data-i18n-alt="hero.name" class="logo">
+            <ul class="navbar-nav">
+                <li><a href="#home" aria-label="Trang đầu" data-i18n-aria="nav.home"><i class='bx bx-home-alt-2'></i></a></li>
+                <li><a href="#about" aria-label="Giới thiệu" data-i18n-aria="nav.about"><i class='bx bx-user'></i></a></li>
+                <li><a href="#services" aria-label="Cách tôi làm việc" data-i18n-aria="nav.services"><i class='bx bx-briefcase'></i></a></li>
+                <li><a href="#experience" aria-label="Kinh nghiệm" data-i18n-aria="nav.experience"><i class='bx bx-book-bookmark'></i></a></li>
+                <li><a href="#recentWork" aria-label="Dự án" data-i18n-aria="nav.work"><i class='bx bx-layer'></i></a></li>
+                <li><a href="#technologies" aria-label="Kỹ năng" data-i18n-aria="nav.skills"><i class='bx bx-cog'></i></a></li>
+                <li><a href="#touch" aria-label="Liên hệ" data-i18n-aria="nav.contact"><i class='bx bx-chat'></i></a></li>
+            </ul>
+            <div class="footer">
+                <p class="copyright" data-i18n="nav.copyright">&#169; 2026 Phạm Tấn Lan Anh</p>
+            </div>
+        </nav>
+        <div class="wrapper__content">
+            <main class="content">
+                <!-- HOME -->
+                <section id="home" class="has-decor">
+                    <div class="decor decor--hero" aria-hidden="true">
+                    <i class="layer bx bx-sitemap dc dc-purple dc-lg h1" data-depth="0.3"></i>
+                    <i class="layer bx bx-note dc dc-yellow h2" data-depth="0.5"></i>
+                    <i class="layer bx bx-search-alt dc dc-pink h3" data-depth="0.2"></i>
+                    <i class="layer bx bx-bar-chart-alt-2 dc dc-teal dc-lg h4" data-depth="0.4"></i>
+                    <i class="layer bx bx-bulb dc dc-yellow h5" data-depth="0.6"></i>
+                    <i class="layer bx bx-task dc dc-purple h6" data-depth="0.3"></i>
+                    <i class="layer bx bx-conversation dc dc-pink dc-lg h7" data-depth="0.4"></i>
+                    <i class="layer bx bx-git-branch dc dc-teal h8" data-depth="0.2"></i>
+                    <i class="layer bx bx-clipboard dc dc-yellow dc-lg h9" data-depth="0.3"></i>
+                    <i class="layer bx bx-data dc dc-purple h10" data-depth="0.5"></i>
+                    <i class="layer bx bx-list-check dc dc-teal dc-lg h11" data-depth="0.2"></i>
+                    <i class="layer bx bx-pie-chart-alt-2 dc dc-pink h12" data-depth="0.4"></i>
+                    <i class="layer bx bx-bug dc dc-yellow h13" data-depth="0.6"></i>
+                    <i class="layer bx bx-message-square-dots dc dc-purple h14" data-depth="0.3"></i>
+                    </div>
+
+                    <div class="home__content">
+                        <div class="home__img--avatar">
+                            <img src="../img/avatar.jpg" alt="Ảnh chân dung Phạm Tấn Lan Anh" data-i18n-alt="hero.portrait" class="avatar">
+                        </div>
+                        <div class="home__name">
+                            <h1 data-i18n="hero.name">Phạm Tấn Lan Anh</h1>
+                        </div>
+                        <div class="home__description">
+                            <p class="text" data-i18n="hero.typing">Tôi hỗ trợ <b>khách hàng B2B</b></p>
+                        </div>
+                        <p class="home__tagline" data-i18n="hero.tagline">Tôi đồng hành cùng đối tác doanh nghiệp khi sử dụng phần mềm: tiếp nhận và xử lý yêu cầu đến khi giải quyết xong, hướng dẫn vận hành hệ thống và phối hợp với đội IT/Product để sản phẩm ngày càng tốt hơn.</p>
+                        <div class="home__social">
+                            <ul>
+                                <li><a href="mailto:phamtanlananh0810@gmail.com" aria-label="Gửi email" data-i18n-aria="social.email"><i class='bx bx-envelope'></i></a></li>
+                                <li><a href="tel:+84975139492" aria-label="Gọi điện" data-i18n-aria="social.phone"><i class='bx bx-phone'></i></a></li>
+                                <li><a href="../new-cv/CV-Pham-Tan-Lan-Anh-Ho-tro-B2B-VI.pdf" data-href-en="../new-cv/CV-Pham-Tan-Lan-Anh-B2B-Support-EN.pdf" data-cv target="_blank" rel="noopener" aria-label="Xem CV Chuyên viên Hỗ trợ Khách hàng B2B" data-i18n-aria="social.cv"><i class='bx bx-file'></i></a></li>
+                            </ul>
+                        </div>
+                        <div class="home__actions">
+                            <a href="#touch" class="hireMe button" data-i18n="hero.contact">Liên hệ với tôi</a>
+                            <a href="#recentWork" class="button button--ghost" data-i18n="hero.work">Xem dự án</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ABOUT -->
+                <section id="about" class="has-decor wrapper__content--item">
+                    <div class="decor decor--gutter" aria-hidden="true">
+                    <i class="layer bx bx-user-voice dc dc-pink dc-lg g1" data-depth="0.3"></i>
+                    <i class="layer bx bx-file dc dc-yellow g2" data-depth="0.5"></i>
+                    <i class="layer bx bx-spreadsheet dc dc-teal g3" data-depth="0.2"></i>
+                    <i class="layer bx bx-target-lock dc dc-purple dc-lg g4" data-depth="0.4"></i>
+                    <i class="layer bx bx-calendar-check dc dc-yellow dc-lg g5" data-depth="0.6"></i>
+                    <i class="layer bx bx-layout dc dc-pink g6" data-depth="0.3"></i>
+                    <i class="layer bx bx-book-content dc dc-purple g7" data-depth="0.4"></i>
+                    <i class="layer bx bx-chart dc dc-teal dc-lg g8" data-depth="0.2"></i>
+                    </div>
+
+                    <div class="about__head">
+                        <h2 class="content__title" data-i18n="about.title">Giới thiệu</h2>
+                    </div>
+                    <div class="about__info leftToRight onScroll">
+                        <img src="../img/avatar.jpg" alt="Ảnh chân dung Phạm Tấn Lan Anh" data-i18n-alt="hero.portrait" class="about__info--img" />
+                        <div class="about__introduction">
+                            <div class="about__introduction--info">
+                                <p class="introduce" data-i18n="about.p1">Xin chào, tôi là <b>Lan Anh</b>, chuyên viên hỗ trợ khách hàng doanh nghiệp với hơn 1 năm kinh nghiệm đồng hành cùng hợp tác xã và hộ kinh doanh sử dụng phần mềm POS, kế toán, thanh toán ngân hàng và chữ ký số.</p>
+                                <p class="introduce" data-i18n="about.p2">Tôi đã hỗ trợ go-live cho 10 khách hàng, đào tạo hơn 100 người dùng, soạn hướng dẫn sử dụng và theo dõi từng vướng mắc của khách hàng đến khi được giải quyết.</p>
+                                <p class="introduce" data-i18n="about.p3">Vì kiêm vai trò BA và QA, tôi hiểu sản phẩm từ bên trong: mô tả lỗi cho đội phát triển kèm bước tái hiện rõ ràng, kiểm tra lại sau khi sửa và chuyển phản hồi của khách hàng thành đề xuất cải tiến.</p>
+                                <p class="introduce" data-i18n="about.p4">Song song, tôi viết hơn 2.500 test case cho các luồng bán hàng, kho, khuyến mãi, thanh toán và hóa đơn điện tử, nên nhận diện nguyên nhân sự cố nhanh hơn.</p>
+                                <div class="about__buttons">
+                                    <a href="../new-cv/CV-Pham-Tan-Lan-Anh-Ho-tro-B2B-VI.pdf" data-href-en="../new-cv/CV-Pham-Tan-Lan-Anh-B2B-Support-EN.pdf" data-cv target="_blank" rel="noopener" class="downloadCV button" data-i18n="about.cv">CV Hỗ trợ Khách hàng B2B</a>
+                                </div>
+                            </div>
+                            <div class="about__highlights">
+                                <h4 data-i18n="about.hlTitle">Nghiệp vụ tôi hỗ trợ khách hàng</h4>
+                                <ul>
+                                    <li><i class='bx bx-check-circle'></i><span data-i18n="about.hl1">Kho: nhập, xuất, chuyển kho, tiêu hao theo định mức BOM</span></li>
+                                    <li><i class='bx bx-check-circle'></i><span data-i18n="about.hl2">Khuyến mãi: voucher, flash sale, combo</span></li>
+                                    <li><i class='bx bx-check-circle'></i><span data-i18n="about.hl3">Sổ quỹ, công nợ, kế toán hộ kinh doanh</span></li>
+                                    <li><i class='bx bx-check-circle'></i><span data-i18n="about.hl4">Thuế và hóa đơn điện tử</span></li>
+                                    <li><i class='bx bx-check-circle'></i><span data-i18n="about.hl5">Thanh toán ngân hàng, đối soát tự động</span></li>
+                                    <li><i class='bx bx-check-circle'></i><span data-i18n="about.hl6">Chữ ký số, hợp đồng điện tử</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about__footer">
+                        <div class="about__footer--item zoom onScroll">
+                            <div class="icon"><i class='bx bxs-badge-check'></i></div>
+                            <div class="item__info counter">
+                                <h3 class="item__info--value number" data-target="3">3</h3>
+                                <p class="item__info--name" data-i18n="about.stat1">Sản phẩm phụ trách</p>
+                            </div>
+                        </div>
+                        <div class="about__footer--item zoom onScroll">
+                            <div class="icon"><i class='bx bxs-select-multiple'></i></div>
+                            <div class="item__info counter">
+                                <h3 class="item__info--value number" data-target="2500" data-suffix="+">2.500+</h3>
+                                <p class="item__info--name" data-i18n="about.stat2">Test case đã viết</p>
+                            </div>
+                        </div>
+                        <div class="about__footer--item zoom onScroll">
+                            <div class="icon"><i class='bx bx-rocket'></i></div>
+                            <div class="item__info counter">
+                                <h3 class="item__info--value number" data-target="10">10</h3>
+                                <p class="item__info--name" data-i18n="about.stat3">Khách hàng go-live</p>
+                            </div>
+                        </div>
+                        <div class="about__footer--item zoom onScroll">
+                            <div class="icon"><i class='bx bx-award'></i></div>
+                            <div class="item__info counter">
+                                <h3 class="item__info--value number" data-target="100" data-suffix="+">100+</h3>
+                                <p class="item__info--name" data-i18n="about.stat4">Người dùng được đào tạo</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CÁCH TÔI LÀM VIỆC -->
+                <section id="services" class="has-decor wrapper__content--item">
+                    <div class="decor decor--gutter" aria-hidden="true">
+                    <i class="layer bx bx-bulb dc dc-yellow dc-lg g1" data-depth="0.3"></i>
+                    <i class="layer bx bx-network-chart dc dc-purple g2" data-depth="0.5"></i>
+                    <i class="layer bx bx-git-merge dc dc-teal dc-lg g3" data-depth="0.2"></i>
+                    <i class="layer bx bx-check-shield dc dc-pink g4" data-depth="0.4"></i>
+                    <i class="layer bx bx-search-alt dc dc-purple dc-lg g5" data-depth="0.6"></i>
+                    <i class="layer bx bx-note dc dc-yellow g6" data-depth="0.3"></i>
+                    <i class="layer bx bx-customize dc dc-teal g7" data-depth="0.4"></i>
+                    <i class="layer bx bx-conversation dc dc-pink dc-lg g8" data-depth="0.2"></i>
+                    </div>
+
+                    <div class="services__head">
+                        <h2 class="content__title" data-i18n="services.title">Cách tôi làm việc</h2>
+                    </div>
+                    <div class="services__info">
+                        <div class="services__info--item zoom onScroll">
+                            <i class='bx bx-search-alt services__icon'></i>
+                            <h3 class="info__item--title" data-i18n="services.s1Title">Theo đến khi giải quyết xong</h3>
+                            <p class="info__item--description" data-i18n="services.s1Text">Mỗi yêu cầu được làm rõ nguyên nhân, hướng dẫn cách xử lý và theo dõi đến khi khách hàng xác nhận ổn. Lỗi của hệ thống được ghi nhận trên Jira và kiểm tra lại trước khi phản hồi.</p>
+                        </div>
+                        <div class="services__info--item zoom onScroll">
+                            <i class='bx bx-target-lock services__icon'></i>
+                            <h3 class="info__item--title" data-i18n="services.s2Title">Giải quyết tận gốc thay vì xử lý từng lần</h3>
+                            <p class="info__item--description" data-i18n="services.s2Text">Thấy chủ cửa hàng phải kiểm tra tiền về thủ công mỗi ngày, tôi đề xuất đối soát tự động: tiền về khớp đơn thì đơn tự chuyển sang Đã thanh toán, vấn đề không còn lặp lại.</p>
+                        </div>
+                        <div class="services__info--item zoom onScroll">
+                            <i class='bx bx-book-open services__icon'></i>
+                            <h3 class="info__item--title" data-i18n="services.s3Title">Hướng dẫn bằng ngôn ngữ của người dùng</h3>
+                            <p class="info__item--description" data-i18n="services.s3Text">Chưa có nền tảng kế toán hay thuế, tôi nghiên cứu quy định hóa đơn điện tử cho hộ kinh doanh và chuyển thành hướng dẫn từng bước mà người không chuyên làm theo được.</p>
+                        </div>
+                    </div>
+                    <div class="services__footer" data-i18n="services.footer">Bạn đang tìm một chuyên viên hỗ trợ hiểu sản phẩm, đồng hành cùng đối tác đến khi vấn đề được giải quyết? <a href="#touch">Liên hệ với tôi!</a></div>
+                </section>
+
+                <!-- KINH NGHIỆM -->
+                <section id="experience" class="has-decor wrapper__content--item">
+                    <div class="decor decor--gutter" aria-hidden="true">
+                    <i class="layer bx bx-briefcase-alt-2 dc dc-pink dc-lg g1" data-depth="0.3"></i>
+                    <i class="layer bx bx-certification dc dc-yellow g2" data-depth="0.5"></i>
+                    <i class="layer bx bx-id-card dc dc-purple g3" data-depth="0.2"></i>
+                    <i class="layer bx bx-line-chart dc dc-teal dc-lg g4" data-depth="0.4"></i>
+                    <i class="layer bx bx-stopwatch dc dc-yellow dc-lg g5" data-depth="0.6"></i>
+                    <i class="layer bx bx-task dc dc-pink g6" data-depth="0.3"></i>
+                    <i class="layer bx bx-file dc dc-teal g7" data-depth="0.4"></i>
+                    <i class="layer bx bx-badge-check dc dc-purple dc-lg g8" data-depth="0.2"></i>
+                    </div>
+
+                    <div class="experience__head">
+                        <h2 class="content__title" data-i18n="exp.title">Kinh nghiệm</h2>
+                    </div>
+                    <div class="experience__info">
+                        <div class="experience__info--item leftToRight onScroll">
+                            <div class="info__item">
+                                <p class="info__item--time" data-i18n="exp.kasTime">08/2025 – 11/2026</p>
+                                <h3 class="info__item--title">Business Analyst / QA</h3>
+                                <p class="info__item--description" data-i18n="exp.kasCompany">Công ty KAS</p>
+                                <p class="info__item--detail" data-i18n="exp.kasDetail">Phụ trách 3 sản phẩm: nền tảng POS cho bán lẻ và F&amp;B, tích hợp thanh toán VPBank cho Liên minh Hợp tác xã, và KSign (chữ ký số, hợp đồng điện tử). Hỗ trợ go-live cho 10 khách hàng, đào tạo hơn 100 thành viên hợp tác xã, tiếp nhận và theo dõi vướng mắc đến khi giải quyết, phối hợp với đội phát triển xử lý lỗi; đặc tả yêu cầu và viết hơn 2.500 test case.</p>
+                            </div>
+                            <div class="info__item">
+                                <p class="info__item--time">03/2025 – 06/2025</p>
+                                <h3 class="info__item--title" data-i18n="exp.tadaRole">Thực tập sinh Product Owner</h3>
+                                <p class="info__item--description">Tada Lab</p>
+                                <p class="info__item--detail" data-i18n="exp.tadaDetail">Xây dựng và sắp xếp ưu tiên product backlog cho các dự án website và thương mại điện tử, giúp nhóm tập trung vào tính năng giá trị cao nhất. Thu thập yêu cầu từ các bên liên quan, soạn tài liệu nghiệp vụ và tổ chức UAT trước khi phát hành; theo dõi tiến độ qua biên bản họp, bảng công việc và báo cáo định kỳ.</p>
+                            </div>
+                            <div class="info__item">
+                                <p class="info__item--time">11/2024 – 01/2025</p>
+                                <h3 class="info__item--title" data-i18n="exp.ibtRole">Thực tập sinh Data Analyst</h3>
+                                <p class="info__item--description" data-i18n="exp.ibtCompany">Viện IBT, Đại học Quốc gia TP. Hồ Chí Minh</p>
+                                <p class="info__item--detail" data-i18n="exp.ibtDetail">Phân tích hiệu quả hoạt động và tiềm năng đầu tư của các công ty S&amp;P 500 từ báo cáo kết quả kinh doanh, bảng cân đối kế toán và báo cáo lưu chuyển tiền tệ. Thu thập, làm sạch dữ liệu bằng Python, áp dụng mô hình thống kê, dự báo và trình bày khuyến nghị đầu tư.</p>
+                            </div>
+                            <span class="line-time"></span>
+                        </div>
+                        <div class="experience__info--item RightToLeft onScroll">
+                            <div class="info__item">
+                                <p class="info__item--time">2020 – 11/2025</p>
+                                <h3 class="info__item--title" data-i18n="exp.eduDegree">Kỹ sư Khoa học Dữ liệu</h3>
+                                <p class="info__item--description" data-i18n="exp.eduSchool">Đại học Công nghiệp TP. Hồ Chí Minh</p>
+                                <p class="info__item--detail" data-i18n="exp.eduDetail">Nền tảng dữ liệu giúp tôi làm việc với SQL, đọc hiểu luồng API của đối tác và phân tích số liệu khi đặc tả nghiệp vụ.</p>
+                            </div>
+                            <div class="info__item">
+                                <p class="info__item--time" data-i18n="exp.langTime">Ngoại ngữ</p>
+                                <h3 class="info__item--title" data-i18n="exp.langTitle">Tiếng Việt · Tiếng Anh</h3>
+                                <p class="info__item--detail" data-i18n="exp.langDetail">Tiếng Việt: bản ngữ. Tiếng Anh: trung cấp, đủ để đọc tài liệu API và đặc tả của đối tác.</p>
+                            </div>
+                            <div class="info__item">
+                                <p class="info__item--time" data-i18n="exp.docsTime">Tài liệu tôi viết</p>
+                                <div class="doc-chips">
+                                    <span>BRD</span><span>SRS</span><span>User story</span><span data-i18n="exp.docAcceptance">Tiêu chí chấp nhận</span><span>As-Is / To-Be</span><span data-i18n="exp.docTests">Test case</span><span data-i18n="exp.docBugs">Báo cáo lỗi</span><span data-i18n="exp.docGuides">Hướng dẫn sử dụng</span><span data-i18n="exp.docRelease">Release note</span>
+                                </div>
+                            </div>
+                            <span class="line-time"></span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- DỰ ÁN TIÊU BIỂU -->
+                <section id="recentWork" class="has-decor wrapper__content--item">
+                    <div class="decor decor--work" aria-hidden="true">
+                    <i class="layer bx bx-store dc dc-purple dc-lg w1" data-depth="0.3"></i>
+                    <i class="layer bx bx-cart dc dc-yellow dc-lg w2" data-depth="0.5"></i>
+                    <i class="layer bx bx-receipt dc dc-pink w3" data-depth="0.2"></i>
+                    <i class="layer bx bx-barcode-reader dc dc-teal w4" data-depth="0.4"></i>
+                    <i class="layer bx bx-package dc dc-purple w5" data-depth="0.6"></i>
+                    <i class="layer bx bx-purchase-tag dc dc-yellow dc-lg w6" data-depth="0.3"></i>
+                    <i class="layer bx bx-credit-card dc dc-yellow dc-lg w7" data-depth="0.4"></i>
+                    <i class="layer bx bx-wallet dc dc-teal w8" data-depth="0.2"></i>
+                    <i class="layer bx bx-transfer-alt dc dc-pink dc-lg w9" data-depth="0.3"></i>
+                    <i class="layer bx bx-coin-stack dc dc-yellow w10" data-depth="0.5"></i>
+                    <i class="layer bx bx-qr-scan dc dc-purple dc-lg w11" data-depth="0.2"></i>
+                    <i class="layer bx bx-money dc dc-teal w12" data-depth="0.4"></i>
+                    <i class="layer bx bx-pen dc dc-pink dc-lg w13" data-depth="0.6"></i>
+                    <i class="layer bx bx-file-blank dc dc-purple w14" data-depth="0.3"></i>
+                    <i class="layer bx bx-shield-quarter dc dc-teal dc-lg w15" data-depth="0.4"></i>
+                    <i class="layer bx bx-key dc dc-yellow w16" data-depth="0.2"></i>
+                    <i class="layer bx bx-fingerprint dc dc-pink dc-lg w17" data-depth="0.3"></i>
+                    <i class="layer bx bx-lock-alt dc dc-purple w18" data-depth="0.5"></i>
+                    </div>
+
+                    <div class="recentWork__head">
+                        <h2 class="content__title" data-i18n="work.title">Dự án tiêu biểu</h2>
+                        <p class="content__lead" data-i18n="work.lead">Ba sản phẩm tôi phụ trách và hỗ trợ khách hàng ở Công ty KAS. Mỗi dự án có bối cảnh, việc tôi làm và sơ đồ các luồng nghiệp vụ chính.</p>
+                    </div>
+                    <div class="recentWork__nav">
+                        <ul>
+                            <li><button type="button" class="recentWork__filter is-active" data-filter="all" aria-pressed="true" data-i18n="work.filterAll">Tất cả</button></li>
+                            <li><button type="button" class="recentWork__filter" data-filter="pos" aria-pressed="false" data-i18n="work.filterPos">POS &amp; Bán lẻ</button></li>
+                            <li><button type="button" class="recentWork__filter" data-filter="fintech" aria-pressed="false">Fintech</button></li>
+                            <li><button type="button" class="recentWork__filter" data-filter="esign" aria-pressed="false" data-i18n="work.filterEsign">Chữ ký số</button></li>
+                        </ul>
+                    </div>
+                    <!-- Quầy tạp hóa 3D (work3d.js): mỗi dự án là một gian; rê chuột vào gian thì camera tiến vào, bấm thì mở thẻ chi tiết bên dưới -->
+                    <div class="work3d">
+                        <canvas class="work3d__canvas" aria-hidden="true"></canvas>
+                        <ul class="work3d__list" aria-label="Mở chi tiết dự án" data-i18n-aria="work.listLabel"></ul>
+                        <p class="work3d__hint" data-i18n="work.hint"><i class='bx bx-pointer' aria-hidden="true"></i>Rê chuột (hoặc chạm) vào một gian để ghé vào, bấm vào gian để xem chi tiết dự án</p>
+                    </div>
+                    <div class="recentWork__container">
+
+                        <!-- CASE 1: POS -->
+                        <article class="case-card case-card--purple fadeUp onScroll" data-category="pos">
+                            <div class="case-card__head">
+                                <div class="case-card__meta"><span class="case-tag" data-i18n="pos.tag">POS · Bán lẻ &amp; F&amp;B</span><span data-i18n="pos.meta">Công ty KAS · 08/2025 – 11/2026 · Business Analyst / QA</span></div>
+                                <h3 class="case-card__title" data-i18n="pos.title">Nền tảng POS cho bán lẻ và F&amp;B</h3>
+                                <p class="case-card__desc" data-i18n="pos.desc">Sản phẩm cốt lõi của công ty: phần mềm bán hàng cho cửa hàng bán lẻ, quán F&amp;B và hộ kinh doanh, đi kèm quản lý kho, khuyến mãi, sổ quỹ, công nợ và hóa đơn điện tử. Tôi phụ trách yêu cầu của sản phẩm từ khảo sát, đặc tả đến nghiệm thu và go-live.</p>
+                            </div>
+                            <div class="case-card__body">
+                                <div class="case-facts">
+                                    <div class="case-fact"><div class="case-fact__label" data-i18n="case.context">Bối cảnh</div><div data-i18n="pos.context">Một hệ thống phải vừa bán hàng, vừa quản lý kho, khuyến mãi, công nợ và xuất hóa đơn đúng quy định cho hộ kinh doanh.</div></div>
+                                    <div class="case-fact"><div class="case-fact__label" data-i18n="case.role">Vai trò của tôi</div><div data-i18n="pos.role">Phụ trách nghiệp vụ và hỗ trợ khách hàng trong nhóm 5 người: đào tạo, hỗ trợ go-live, tài liệu người dùng, xử lý vướng mắc cùng đội phát triển.</div></div>
+                                    <div class="case-fact"><div class="case-fact__label" data-i18n="case.results">Kết quả</div><div data-i18n="pos.results"><b>2.500+</b> test case · <b>10</b> khách hàng go-live · <b>100+</b> thành viên hợp tác xã được đào tạo.</div></div>
+                                </div>
+
+                                <div>
+                                    <h4 data-i18n="case.did">Việc tôi đã làm</h4>
+                                    <ul class="case-list">
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did1"><b>Kho:</b> nhập kho, xuất kho, chuyển kho; sản xuất và gia công theo định mức BOM, trong đó lệnh sản xuất trừ tồn nguyên liệu và tạo thành phẩm.</span></li>
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did2"><b>Khuyến mãi:</b> voucher, flash sale, combo với quy tắc cộng dồn, điều kiện áp dụng và tình huống biên khi thanh toán, để các chương trình chồng nhau vẫn cho kết quả nhất quán.</span></li>
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did3"><b>Tài chính – kế toán:</b> phiếu thu chi sổ quỹ, công nợ khách hàng và kế toán đơn giản cho hộ kinh doanh.</span></li>
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did4"><b>Thuế và hóa đơn điện tử:</b> tự nghiên cứu quy định từ con số 0, đặc tả để hộ kinh doanh xuất hóa đơn trực tiếp từ POS mà vẫn đúng quy định.</span></li>
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did5"><b>Kiểm thử:</b> viết hơn 2.500 test case từ yêu cầu, quy tắc nghiệp vụ và tiêu chí chấp nhận, phủ luồng chính, giá trị biên và tình huống biên; kiểm thử chức năng, hồi quy và UAT trên staging và production; ghi lỗi trên Jira (bước tái hiện, kết quả mong đợi và thực tế, bằng chứng, mức độ) và kiểm thử lại trước mỗi lần phát hành; đối chiếu số tồn kho bằng SQL.</span></li>
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did6"><b>Triển khai:</b> hướng dẫn sử dụng, release note, tài liệu đào tạo; hỗ trợ go-live cho 10 khách hàng. Dùng ChatGPT, NotebookLM soạn nháp rồi đối chiếu với quy tắc nghiệp vụ thực tế.</span></li>
+                                    </ul>
+                                </div>
+
+                                <div class="case-flows">
+                                    <div class="case-flow" style="flex-basis: 440px">
+                                        <h4 data-i18n="pos.bomTitle">Luồng sản xuất theo định mức BOM</h4>
+                                        <p data-i18n="pos.bomDesc">Lệnh sản xuất hoặc gia công lấy định mức nguyên vật liệu làm đầu vào, trừ tồn nguyên liệu tương ứng rồi tạo thành phẩm trong kho.</p>
+                                        <div class="flow-scroll">
+                                            <div class="flow" style="width: 440px; height: 256px">
+                                                <svg class="arrow" viewBox="0 0 87 8" preserveAspectRatio="none" style="left: 176px; top: 120px; width: 87px; height: 8px; stroke: #6E6B8F" aria-hidden="true"><path d="M 0 4 L 83 4" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow arrow--dashed" viewBox="0 0 8 43" preserveAspectRatio="none" style="left: 348px; top: 48px; width: 8px; height: 43px; stroke: #5B5BD6" aria-hidden="true"><path d="M 4 0 L 4 39" marker-end="url(#ah-purple)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 43" preserveAspectRatio="none" style="left: 348px; top: 156px; width: 8px; height: 43px; stroke: #6E6B8F" aria-hidden="true"><path d="M 4 0 L 4 39" marker-end="url(#ah-gray)"/></svg>
+                                                <div class="node n-purple-dash" style="left: 264px; top: 0; width: 176px; height: 48px" data-i18n="pos.bomN1">Định mức nguyên vật liệu (BOM)</div>
+                                                <div class="node n-purple-soft" style="left: 0; top: 92px; width: 176px; height: 64px" data-i18n="pos.bomN2">Lệnh sản xuất hoặc gia công</div>
+                                                <div class="node n-purple-line" style="left: 264px; top: 92px; width: 176px; height: 64px" data-i18n="pos.bomN3">Trừ tồn nguyên vật liệu</div>
+                                                <div class="node n-purple" style="left: 264px; top: 200px; width: 176px; height: 56px" data-i18n="pos.bomN4">Tạo thành phẩm trong kho</div>
+                                                <div class="flow-label" style="left: 364px; top: 62px; width: 56px; color: #4B4BC8; font-weight: 400" data-i18n="pos.bomInput">đầu vào</div>
+                                                <div class="flow-note" style="left: 0; top: 204px; width: 220px" data-i18n="pos.bomNote">Một lệnh cập nhật cùng lúc hai phía tồn kho: nguyên liệu giảm, thành phẩm tăng.</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="case-flow" style="flex-basis: 546px">
+                                        <h4 data-i18n="pos.qaTitle">Vòng kiểm thử trước mỗi lần phát hành</h4>
+                                        <p data-i18n="pos.qaDesc">Test case được chạy qua kiểm thử chức năng, hồi quy và UAT. Còn lỗi thì ghi nhận và kiểm thử lại; hết lỗi mới phát hành, go-live và đào tạo người dùng.</p>
+                                        <div class="flow-scroll">
+                                            <div class="flow" style="width: 546px; height: 256px">
+                                                <svg class="arrow" viewBox="0 0 47 8" preserveAspectRatio="none" style="left: 150px; top: 24px; width: 47px; height: 8px; stroke: #6E6B8F" aria-hidden="true"><path d="M 0 4 L 43 4" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 47 8" preserveAspectRatio="none" style="left: 348px; top: 24px; width: 47px; height: 8px; stroke: #6E6B8F" aria-hidden="true"><path d="M 0 4 L 43 4" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 39" preserveAspectRatio="none" style="left: 467px; top: 56px; width: 8px; height: 39px; stroke: #6E6B8F" aria-hidden="true"><path d="M 4 0 L 4 35" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 52 8" preserveAspectRatio="none" style="left: 349px; top: 128px; width: 52px; height: 8px; stroke: #D92D42" aria-hidden="true"><path d="M 52 4 L 4 4" marker-end="url(#ah-pink)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 47" preserveAspectRatio="none" style="left: 269px; top: 57px; width: 8px; height: 47px; stroke: #D92D42" aria-hidden="true"><path d="M 4 47 L 4 4" marker-end="url(#ah-pink)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 35" preserveAspectRatio="none" style="left: 467px; top: 168px; width: 8px; height: 35px; stroke: #11765F" aria-hidden="true"><path d="M 4 0 L 4 31" marker-end="url(#ah-teal)"/></svg>
+                                                <div class="node n-purple-soft" style="left: 0; top: 0; width: 150px; height: 56px" data-i18n="pos.qaN1">Viết test case</div>
+                                                <div class="node n-purple-soft" style="left: 198px; top: 0; width: 150px; height: 56px" data-i18n="pos.qaN2">Kiểm thử chức năng, hồi quy</div>
+                                                <div class="node n-purple-soft" style="left: 396px; top: 0; width: 150px; height: 56px" data-i18n="pos.qaN3">UAT trên staging, production</div>
+                                                <div class="node node--diamond n-yellow" style="left: 401px; top: 96px; width: 140px; height: 72px" data-i18n="pos.qaN4">Còn lỗi?</div>
+                                                <div class="node n-pink-soft" style="left: 198px; top: 104px; width: 150px; height: 56px" data-i18n="pos.qaN5">Ghi nhận lỗi, kiểm thử lại</div>
+                                                <div class="node n-teal" style="left: 396px; top: 204px; width: 150px; height: 52px" data-i18n="pos.qaN6">Phát hành, go-live, đào tạo</div>
+                                                <div class="flow-label" style="left: 357px; top: 104px; width: 36px; color: #D92D42" data-i18n="flow.yes">Có</div>
+                                                <div class="flow-label" style="left: 483px; top: 178px; width: 44px; color: #11765F" data-i18n="flow.no">Không</div>
+                                                <div class="flow-note" style="left: 0; top: 100px; width: 170px" data-i18n="pos.qaNote">Mỗi lỗi được ghi nhận và kiểm thử lại cho đến khi đạt, rồi mới phát hành.</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- CASE 2: VPBANK -->
+                        <article class="case-card case-card--yellow fadeUp onScroll" data-category="fintech">
+                            <div class="case-card__head">
+                                <div class="case-card__meta"><span class="case-tag" data-i18n="vp.tag">Fintech · Tích hợp ngân hàng</span><span data-i18n="case.metaKas">Công ty KAS · Business Analyst / QA</span></div>
+                                <h3 class="case-card__title" data-i18n="vp.title">Tích hợp thanh toán VPBank cho Liên minh Hợp tác xã</h3>
+                                <p class="case-card__desc" data-i18n="vp.desc">Kết nối thanh toán giữa hợp tác xã, các hộ kinh doanh thành viên và VPBank. Tiền đi theo cả hai chiều và nhiều nghiệp vụ bán hàng phụ thuộc vào đó, nên luồng phải rõ ai làm gì, lúc nào, với dữ liệu nào.</p>
+                            </div>
+                            <div class="case-card__body">
+                                <div class="case-facts">
+                                    <div class="case-fact case-fact--slate"><div class="case-fact__label" data-i18n="vp.reqLabel">Yêu cầu ban đầu</div><div class="case-fact__value" data-i18n="vp.req">Tích hợp API ngân hàng VPBank.</div></div>
+                                    <div class="case-fact case-fact--rose"><div class="case-fact__label" data-i18n="vp.problemLabel">Vấn đề thật sự</div><div class="case-fact__value" data-i18n="vp.problem">Chủ cửa hàng phải kiểm tra tiền về bằng tay mỗi ngày.</div></div>
+                                    <div class="case-fact case-fact--gold"><div class="case-fact__label" data-i18n="vp.solutionLabel">Giải pháp tôi đề xuất</div><div class="case-fact__value" data-i18n="vp.solution">Đối soát tự động: tiền về khớp đơn thì đơn tự chuyển sang Đã thanh toán.</div></div>
+                                </div>
+
+                                <div>
+                                    <h4 data-i18n="case.did">Việc tôi đã làm</h4>
+                                    <ul class="case-list">
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="vp.did1">Mô hình hóa luồng thanh toán giữa hợp tác xã và các hộ kinh doanh thành viên, gồm dòng tiền hai chiều và các nghiệp vụ bán hàng phụ thuộc vào đó.</span></li>
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="vp.did2">Xác định cơ chế đối soát tự động thay cho việc kiểm tra thủ công hằng ngày.</span></li>
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="vp.did3">Thiết kế luồng onboarding: tạo hộ kinh doanh thuộc hợp tác xã thì hệ thống tự mở tài khoản VPBank gắn mã giới thiệu của hợp tác xã, truy vết được quyền sở hữu từ ngày đầu.</span></li>
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="vp.did4">Đặc tả việc bàn giao mã khách hàng và khóa khách hàng để khởi tạo giao dịch, đăng ký nhận thông báo trạng thái giao dịch và biến động số dư.</span></li>
+                                    </ul>
+                                </div>
+
+                                <div class="case-flows">
+                                    <div class="case-flow" style="flex-basis: 640px">
+                                        <h4 data-i18n="vp.reconTitle">Luồng đối soát tự động</h4>
+                                        <p data-i18n="vp.reconDesc">Bốn bên tham gia, mỗi bên một làn. Khi VPBank báo tiền về, hệ thống POS tự khớp với đơn hàng và chuyển trạng thái, chủ cửa hàng không cần kiểm tra bằng tay.</p>
+                                        <div class="flow-scroll">
+                                            <div class="flow" style="width: 640px; height: 364px">
+                                                <div class="lane lane--warm" style="left: 0; top: 0; width: 640px; height: 88px"></div>
+                                                <div class="lane lane--cool" style="left: 0; top: 92px; width: 640px; height: 88px"></div>
+                                                <div class="lane lane--warm" style="left: 0; top: 184px; width: 640px; height: 88px"></div>
+                                                <div class="lane lane--cool" style="left: 0; top: 276px; width: 640px; height: 88px"></div>
+                                                <svg class="arrow" viewBox="0 0 8 35" preserveAspectRatio="none" style="left: 182px; top: 72px; width: 8px; height: 35px; stroke: #6E6B8F" aria-hidden="true"><path d="M 4 0 L 4 31" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 114 8" preserveAspectRatio="none" style="left: 256px; top: 132px; width: 114px; height: 8px; stroke: #6E6B8F" aria-hidden="true"><path d="M 0 4 L 114 4"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 63" preserveAspectRatio="none" style="left: 366px; top: 136px; width: 8px; height: 63px; stroke: #6E6B8F" aria-hidden="true"><path d="M 4 0 L 4 59" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 47 8" preserveAspectRatio="none" style="left: 440px; top: 224px; width: 47px; height: 8px; stroke: #B8960A" aria-hidden="true"><path d="M 0 4 L 43 4" marker-end="url(#ah-gold)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 35" preserveAspectRatio="none" style="left: 554px; top: 256px; width: 8px; height: 35px; stroke: #11765F" aria-hidden="true"><path d="M 4 0 L 4 31" marker-end="url(#ah-teal)"/></svg>
+                                                <div class="node n-yellow-line" style="left: 116px; top: 16px; width: 140px; height: 56px" data-i18n="vp.reconN1">Khách chuyển khoản</div>
+                                                <div class="node n-gray-line" style="left: 116px; top: 108px; width: 140px; height: 56px" data-i18n="vp.reconN2">Báo biến động số dư</div>
+                                                <div class="node n-yellow-mid" style="left: 300px; top: 200px; width: 140px; height: 56px" data-i18n="vp.reconN3">Khớp giao dịch với đơn hàng</div>
+                                                <div class="node n-yellow" style="left: 488px; top: 200px; width: 140px; height: 56px" data-i18n="vp.reconN4">Đơn tự chuyển Đã thanh toán</div>
+                                                <div class="node n-teal-soft" style="left: 488px; top: 292px; width: 140px; height: 56px" data-i18n="vp.reconN5">Hết kiểm tra thủ công</div>
+                                                <div class="lane-label" style="left: 12px; top: 10px; width: 96px; color: #6B5300" data-i18n="vp.laneCustomer">Khách hàng</div>
+                                                <div class="lane-label" style="left: 12px; top: 102px; width: 96px; color: #454360">VPBank</div>
+                                                <div class="lane-label" style="left: 12px; top: 194px; width: 96px; color: #6B5300" data-i18n="vp.lanePos">Hệ thống POS</div>
+                                                <div class="lane-label" style="left: 12px; top: 286px; width: 96px; color: #454360" data-i18n="vp.laneMerchant">Chủ cửa hàng</div>
+                                                <div class="flow-label" style="left: 285px; top: 112px; width: 56px; color: #5E5C7F; font-weight: 400" data-i18n="vp.viaApi">qua API</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="case-flow" style="flex-basis: 340px">
+                                        <h4 data-i18n="vp.onbTitle">Luồng onboarding hộ kinh doanh</h4>
+                                        <p data-i18n="vp.onbDesc">Tài khoản ngân hàng được mở ngay khi tạo hộ kinh doanh, gắn sẵn mã giới thiệu để biết hộ thuộc hợp tác xã nào.</p>
+                                        <div class="flow-scroll">
+                                            <div class="flow" style="width: 340px; height: 368px">
+                                                <svg class="arrow" viewBox="0 0 8 31" preserveAspectRatio="none" style="left: 166px; top: 48px; width: 8px; height: 31px; stroke: #6E6B8F" aria-hidden="true"><path d="M 4 0 L 4 27" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 31" preserveAspectRatio="none" style="left: 166px; top: 128px; width: 8px; height: 31px; stroke: #6E6B8F" aria-hidden="true"><path d="M 4 0 L 4 27" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 31" preserveAspectRatio="none" style="left: 166px; top: 208px; width: 8px; height: 31px; stroke: #6E6B8F" aria-hidden="true"><path d="M 4 0 L 4 27" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 31" preserveAspectRatio="none" style="left: 166px; top: 288px; width: 8px; height: 31px; stroke: #6E6B8F" aria-hidden="true"><path d="M 4 0 L 4 27" marker-end="url(#ah-gray)"/></svg>
+                                                <div class="node n-yellow-line" style="left: 20px; top: 0; width: 300px; height: 48px" data-i18n="vp.onbN1">Tạo hộ kinh doanh thuộc hợp tác xã</div>
+                                                <div class="node n-yellow-soft" style="left: 20px; top: 80px; width: 300px; height: 48px" data-i18n="vp.onbN2">Tự động mở tài khoản VPBank</div>
+                                                <div class="node n-yellow-soft" style="left: 20px; top: 160px; width: 300px; height: 48px" data-i18n="vp.onbN3">Gắn mã giới thiệu của hợp tác xã</div>
+                                                <div class="node n-purple-soft" style="left: 20px; top: 240px; width: 300px; height: 48px" data-i18n="vp.onbN4">Bàn giao mã khách hàng và khóa khách hàng</div>
+                                                <div class="node n-yellow" style="left: 20px; top: 320px; width: 300px; height: 48px" data-i18n="vp.onbN5">Khởi tạo giao dịch, nhận thông báo</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- CASE 3: KSIGN -->
+                        <article class="case-card case-card--pink fadeUp onScroll" data-category="esign">
+                            <div class="case-card__head">
+                                <div class="case-card__meta"><span class="case-tag" data-i18n="ks.tag">E-signature · Chữ ký số</span><span data-i18n="case.metaKas">Công ty KAS · Business Analyst / QA</span></div>
+                                <h3 class="case-card__title" data-i18n="ks.title">KSign: chữ ký số và hợp đồng điện tử</h3>
+                                <p class="case-card__desc" data-i18n="ks.desc">Luồng ký hợp đồng giữa hợp tác xã và các thành viên, từ bản nháp đến văn bản hoàn tất. Hai bên ký có mức rủi ro khác nhau, nên mỗi bên được xác thực theo một cách riêng.</p>
+                            </div>
+                            <div class="case-card__body">
+                                <div class="case-facts">
+                                    <div class="case-fact case-fact--violet"><div class="case-fact__label" data-i18n="ks.memberLabel">Thành viên hợp tác xã</div><div class="case-fact__value" data-i18n="ks.member">Ký điện tử, OTP email hai bước</div></div>
+                                    <div class="case-fact case-fact--rose"><div class="case-fact__label" data-i18n="ks.coopLabel">Hợp tác xã</div><div class="case-fact__value" data-i18n="ks.coop">USB token và ký từ xa qua HSM</div></div>
+                                </div>
+
+                                <div>
+                                    <h4 data-i18n="case.did">Việc tôi đã làm</h4>
+                                    <ul class="case-list">
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="ks.did1">Phân tích luồng ký hợp đồng giữa hợp tác xã và thành viên, từ bản nháp đến văn bản hoàn tất.</span></li>
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="ks.did2">Đặc tả hai phương thức xác thực tương ứng hai mức rủi ro.</span></li>
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="ks.did3">Kiểm thử toàn bộ hành trình ký: gửi lời mời, xác thực, đặt vị trí chữ ký, lưu trữ văn bản đã ký và nhật ký kiểm toán.</span></li>
+                                    </ul>
+                                </div>
+
+                                <div class="case-flows">
+                                    <div class="case-flow case-flow--wide">
+                                        <h4 data-i18n="ks.flowTitle">Luồng ký hợp đồng</h4>
+                                        <p data-i18n="ks.flowDesc">Sau khi gửi lời mời, luồng rẽ theo người ký: thành viên đi nhánh trên, hợp tác xã đi nhánh dưới. Hai nhánh gộp lại ở bước đặt chữ ký, rồi văn bản được lưu và ghi nhật ký trước khi hoàn tất.</p>
+                                        <div class="flow-scroll">
+                                            <div class="flow" style="width: 940px; height: 324px">
+                                                <svg class="arrow" viewBox="0 0 47 8" preserveAspectRatio="none" style="left: 136px; top: 112px; width: 47px; height: 8px; stroke: #6E6B8F" aria-hidden="true"><path d="M 0 4 L 43 4" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 47 8" preserveAspectRatio="none" style="left: 320px; top: 112px; width: 47px; height: 8px; stroke: #6E6B8F" aria-hidden="true"><path d="M 0 4 L 43 4" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 40" preserveAspectRatio="none" style="left: 428px; top: 36px; width: 8px; height: 40px; stroke: #5B5BD6" aria-hidden="true"><path d="M 4 0 L 4 40"/></svg>
+                                                <svg class="arrow" viewBox="0 0 119 8" preserveAspectRatio="none" style="left: 432px; top: 32px; width: 119px; height: 8px; stroke: #5B5BD6" aria-hidden="true"><path d="M 0 4 L 115 4" marker-end="url(#ah-purple)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 44" preserveAspectRatio="none" style="left: 428px; top: 156px; width: 8px; height: 44px; stroke: #D92D42" aria-hidden="true"><path d="M 4 0 L 4 44"/></svg>
+                                                <svg class="arrow" viewBox="0 0 119 8" preserveAspectRatio="none" style="left: 432px; top: 196px; width: 119px; height: 8px; stroke: #D92D42" aria-hidden="true"><path d="M 0 4 L 115 4" marker-end="url(#ah-pink)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 34 8" preserveAspectRatio="none" style="left: 732px; top: 32px; width: 34px; height: 8px; stroke: #6E6B8F" aria-hidden="true"><path d="M 0 4 L 34 4"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 80" preserveAspectRatio="none" style="left: 762px; top: 36px; width: 8px; height: 80px; stroke: #6E6B8F" aria-hidden="true"><path d="M 4 0 L 4 80"/></svg>
+                                                <svg class="arrow" viewBox="0 0 34 8" preserveAspectRatio="none" style="left: 732px; top: 196px; width: 34px; height: 8px; stroke: #6E6B8F" aria-hidden="true"><path d="M 0 4 L 34 4"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 84" preserveAspectRatio="none" style="left: 762px; top: 116px; width: 8px; height: 84px; stroke: #6E6B8F" aria-hidden="true"><path d="M 4 0 L 4 84"/></svg>
+                                                <svg class="arrow" viewBox="0 0 33 8" preserveAspectRatio="none" style="left: 766px; top: 112px; width: 33px; height: 8px; stroke: #6E6B8F" aria-hidden="true"><path d="M 0 4 L 29 4" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 8 119" preserveAspectRatio="none" style="left: 866px; top: 144px; width: 8px; height: 119px; stroke: #6E6B8F" aria-hidden="true"><path d="M 4 0 L 4 115" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 47 8" preserveAspectRatio="none" style="left: 753px; top: 288px; width: 47px; height: 8px; stroke: #6E6B8F" aria-hidden="true"><path d="M 47 4 L 4 4" marker-end="url(#ah-gray)"/></svg>
+                                                <svg class="arrow" viewBox="0 0 47 8" preserveAspectRatio="none" style="left: 553px; top: 288px; width: 47px; height: 8px; stroke: #D92D42" aria-hidden="true"><path d="M 47 4 L 4 4" marker-end="url(#ah-pink)"/></svg>
+                                                <div class="node n-slate" style="left: 0; top: 88px; width: 136px; height: 56px" data-i18n="ks.n1">Bản nháp hợp đồng</div>
+                                                <div class="node n-pink-soft" style="left: 184px; top: 88px; width: 136px; height: 56px" data-i18n="ks.n2">Gửi lời mời ký</div>
+                                                <div class="node node--diamond n-yellow" style="left: 368px; top: 76px; width: 128px; height: 80px" data-i18n="ks.n3">Ai ký?</div>
+                                                <div class="node node--rich n-purple-soft n-purple-border" style="left: 552px; top: 0; width: 180px; height: 72px" data-i18n="ks.n4"><span><b>Xác thực mức 1</b><br>Ký điện tử · OTP email hai bước</span></div>
+                                                <div class="node node--rich n-pink-soft n-pink-border" style="left: 552px; top: 164px; width: 180px; height: 72px" data-i18n="ks.n5"><span><b>Xác thực mức 2</b><br>USB token và ký từ xa qua HSM</span></div>
+                                                <div class="node n-purple-soft" style="left: 800px; top: 88px; width: 140px; height: 56px" data-i18n="ks.n6">Đặt vị trí chữ ký</div>
+                                                <div class="node n-teal-soft" style="left: 800px; top: 264px; width: 140px; height: 56px" data-i18n="ks.n7">Lưu văn bản đã ký</div>
+                                                <div class="node n-yellow-soft" style="left: 600px; top: 264px; width: 152px; height: 56px" data-i18n="ks.n8">Ghi nhật ký (audit log)</div>
+                                                <div class="node n-pink" style="left: 400px; top: 264px; width: 152px; height: 56px" data-i18n="ks.n9">Hợp đồng hoàn tất</div>
+                                                <div class="flow-label" style="left: 442px; top: 8px; width: 100px; color: #4B4BC8" data-i18n="ks.branchMember">Thành viên</div>
+                                                <div class="flow-label" style="left: 442px; top: 212px; width: 100px; color: #B3172A" data-i18n="ks.branchCoop">Hợp tác xã</div>
+                                                <div class="flow-note" style="left: 0; top: 252px; width: 340px" data-i18n="ks.note"><b>Hai mức rủi ro, hai cách xác thực:</b> thành viên ký điện tử với OTP email hai bước; hợp tác xã ký bằng USB token và ký từ xa qua HSM.</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- KỸ NĂNG: render từ app.skills trong app.js -->
+                <section id="technologies" class="has-decor wrapper__content--item">
+                    <div class="decor decor--gutter" aria-hidden="true">
+                    <i class="layer bx bx-customize dc dc-purple dc-lg g1" data-depth="0.3"></i>
+                    <i class="layer bx bx-category dc dc-yellow g2" data-depth="0.5"></i>
+                    <i class="layer bx bx-data dc dc-teal g3" data-depth="0.2"></i>
+                    <i class="layer bx bx-bug dc dc-pink dc-lg g4" data-depth="0.4"></i>
+                    <i class="layer bx bx-spreadsheet dc dc-yellow dc-lg g5" data-depth="0.6"></i>
+                    <i class="layer bx bx-pie-chart-alt-2 dc dc-purple g6" data-depth="0.3"></i>
+                    <i class="layer bx bx-list-check dc dc-teal g7" data-depth="0.4"></i>
+                    <i class="layer bx bx-cog dc dc-pink dc-lg g8" data-depth="0.2"></i>
+                    </div>
+
+                    <div class="technologies__head">
+                        <h2 class="content__title" data-i18n="skills.title">Kỹ năng</h2>
+                        <p class="content__lead" data-i18n="skills.lead">Hỗ trợ khách hàng dựa trên nền tảng nghiệp vụ và kiểm thử: hiểu sản phẩm đủ sâu để giải quyết đúng vấn đề.</p>
+                    </div>
+                    <div class="technologies__container"></div>
+                </section>
+
+                <!-- LIÊN HỆ -->
+                <section id="touch" class="has-decor wrapper__content--item">
+                    <div class="decor decor--gutter" aria-hidden="true">
+                    <i class="layer bx bx-mail-send dc dc-pink dc-lg g1" data-depth="0.3"></i>
+                    <i class="layer bx bx-conversation dc dc-purple g2" data-depth="0.5"></i>
+                    <i class="layer bx bx-envelope dc dc-yellow g3" data-depth="0.2"></i>
+                    <i class="layer bx bx-message-square-dots dc dc-teal dc-lg g4" data-depth="0.4"></i>
+                    <i class="layer bx bx-phone dc dc-pink g5" data-depth="0.6"></i>
+                    <i class="layer bx bx-user-voice dc dc-yellow dc-lg g6" data-depth="0.3"></i>
+                    <i class="layer bx bx-map dc dc-teal g7" data-depth="0.4"></i>
+                    <i class="layer bx bx-chat dc dc-purple dc-lg g8" data-depth="0.2"></i>
+                    </div>
+
+                    <div class="touch__head">
+                        <h2 class="content__title" data-i18n="touch.title">Liên hệ</h2>
+                    </div>
+                    <div class="touch__container">
+                        <div class="touch__header zoom onScroll">
+                            <h3 class="touch__container--title" data-i18n="touch.heading">Cùng trao đổi về cơ hội hợp tác!</h3>
+                            <p class="touch__container--description" data-i18n="touch.desc">Tôi đang tìm vị trí Chuyên viên Hỗ trợ Khách hàng B2B để đồng hành cùng đối tác doanh nghiệp. Không thích điền form? Gửi <a href="mailto:phamtanlananh0810@gmail.com">email</a> cho tôi nhé.</p>
+                            <ul class="touch__contacts">
+                                <li><i class='bx bx-envelope'></i><a href="mailto:phamtanlananh0810@gmail.com">phamtanlananh0810@gmail.com</a></li>
+                                <li><i class='bx bx-phone'></i><a href="tel:+84975139492">(+84) 975 139 492</a></li>
+                                <li><i class='bx bx-map'></i><span data-i18n="touch.address">Phường An Nhơn, TP. Hồ Chí Minh</span></li>
+                            </ul>
+                        </div>
+                        <div class="touch__form zoom onScroll">
+                            <form>
+                                <div class="touch__form--row">
+                                    <label><span data-i18n="touch.name">Họ tên</span>
+                                        <input type="text" name="name" required autocomplete="name" class="touch__form--field">
+                                    </label>
+                                    <label><span>Email</span>
+                                        <input type="email" name="email" required autocomplete="email" class="touch__form--field">
+                                    </label>
+                                </div>
+                                <div class="touch__form--row">
+                                    <label><span data-i18n="touch.message">Lời nhắn</span>
+                                        <textarea name="message" required class="touch__form--field field-area"></textarea>
+                                    </label>
+                                </div>
+                                <button type="submit" class="button" data-i18n="touch.send">Gửi tin nhắn</button>
+                                <p class="touch__form--hint" data-i18n="touch.hint">Nút gửi sẽ mở ứng dụng email của bạn với nội dung đã điền.</p>
+                            </form>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../i18n.js"></script>
+    <script src="../roles/ho-tro-b2b.js"></script>
+    <script src="../app.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="../work3d.js"></script>
+    <script>
+        // Icon trang trí ở mỗi mục di chuyển theo chuột
+        if (window.Parallax && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.querySelectorAll('.decor').forEach(function (scene) {
+                new Parallax(scene);
+            });
+        }
+    </script>
+</body>
+</html>

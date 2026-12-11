@@ -185,9 +185,10 @@ a{
 
 @media only screen and (max-width: 767px){
     .role-switch{
-        top: 12px;
-        right: auto;
-        left: 12px;
+        top: 64px;
+        right: 12px;
+        left: auto;
+        gap: 2px;
     }
     .role-switch__link{
         min-height: 36px;
