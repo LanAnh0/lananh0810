@@ -47,7 +47,7 @@ const app = {
         },
         {
             group: ['QA / QC & triển khai', 'QA / QC & rollout'],
-            role: ['Kiểm thử thủ công · 1.000+ test case', 'Manual testing · 1,000+ test cases'],
+            role: ['Kiểm thử thủ công · 2.500+ test case', 'Manual testing · 2,500+ test cases'],
             icon: 'bx-check-shield',
             color: 'pink',
             sections: [
@@ -248,6 +248,8 @@ const app = {
     },
 
     start: function () {
+        // Trang portfolio theo vị trí (roles/*.js) có thể sắp xếp lại các thẻ kỹ năng
+        if (window.ROLE && typeof window.ROLE.skills === 'function') this.skills = window.ROLE.skills(this.skills);
         this.renderSkills(this.skills);
         this.filterRecentWork();
         this.contactForm();

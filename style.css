@@ -141,6 +141,61 @@ a{
     }
 }
 
+/* Chuyển portfolio theo vị trí: BA (trang gốc), Tester, Triển khai */
+.role-switch{
+    position: fixed;
+    top: 20px;
+    right: 140px;
+    z-index: 5;
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+    background: #fff;
+    border-radius: 60px;
+    box-shadow: 0px 5px 20px 0px rgb(69 67 96 / 15%);
+}
+
+.role-switch__link{
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 0 14px;
+    border-radius: 60px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #5E5C7F;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all .3s ease-in-out;
+}
+
+.role-switch__link:hover{
+    color: #C99A00;
+}
+
+.role-switch__link.is-active{
+    background: #353353;
+    color: #fff;
+}
+
+.role-switch__link:focus-visible{
+    outline: 3px solid #FFD15C;
+    outline-offset: 2px;
+}
+
+@media only screen and (max-width: 767px){
+    .role-switch{
+        top: 12px;
+        right: auto;
+        left: 12px;
+    }
+    .role-switch__link{
+        min-height: 36px;
+        padding: 0 10px;
+        font-size: 13px;
+    }
+}
+
 /* SCROLLBAR */
 html ::-webkit-scrollbar {
     border-radius: 0;

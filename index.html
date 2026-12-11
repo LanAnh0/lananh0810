@@ -45,6 +45,13 @@
         <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false" title="English">EN</button>
     </div>
 
+    <!-- Portfolio theo vị trí: trang gốc là BA; tester/ và trien-khai/ được sinh từ trang này bằng tools/build-roles.js -->
+    <nav class="role-switch" aria-label="Portfolio theo vị trí" data-i18n-aria="role.label">
+        <a href="./" class="role-switch__link is-active" data-role="ba" aria-current="page">BA</a>
+        <a href="./tester/" class="role-switch__link" data-role="tester">Tester</a>
+        <a href="./trien-khai/" class="role-switch__link" data-role="trien-khai" data-i18n="role.impl">Triển khai</a>
+    </nav>
+
     <div class="container">
         <nav class="navbar" aria-label="Điều hướng" data-i18n-aria="nav.label">
             <img src="./img/avatar.jpg" alt="Phạm Tấn Lan Anh" data-i18n-alt="hero.name" class="logo">
@@ -97,7 +104,7 @@
                             <ul>
                                 <li><a href="mailto:phamtanlananh0810@gmail.com" aria-label="Gửi email" data-i18n-aria="social.email"><i class='bx bx-envelope'></i></a></li>
                                 <li><a href="tel:+84975139492" aria-label="Gọi điện" data-i18n-aria="social.phone"><i class='bx bx-phone'></i></a></li>
-                                <li><a href="./new-cv/CV-Pham-Tan-Lan-Anh-BA.pdf" target="_blank" rel="noopener" aria-label="Xem CV Business Analyst" data-i18n-aria="social.cv"><i class='bx bx-file'></i></a></li>
+                                <li><a href="./new-cv/CV-Pham-Tan-Lan-Anh-BA-VI.pdf" data-href-en="./new-cv/CV-Pham-Tan-Lan-Anh-BA-EN.pdf" data-cv target="_blank" rel="noopener" aria-label="Xem CV Business Analyst" data-i18n-aria="social.cv"><i class='bx bx-file'></i></a></li>
                             </ul>
                         </div>
                         <div class="home__actions">
@@ -130,10 +137,9 @@
                                 <p class="introduce" data-i18n="about.p1">Xin chào, tôi là <b>Lan Anh</b>, Business Analyst với hơn 1 năm kinh nghiệm triển khai phần mềm POS cho bán lẻ và F&amp;B, kế toán hộ kinh doanh, tích hợp thanh toán ngân hàng và chữ ký số.</p>
                                 <p class="introduce" data-i18n="about.p2">Là BA duy nhất trong nhóm đa chức năng 5 người, tôi phụ trách 3 sản phẩm từ khảo sát đến go-live và tự xác định đầu việc thay vì chờ được giao.</p>
                                 <p class="introduce" data-i18n="about.p3">Nền tảng Kỹ sư Khoa học Dữ liệu giúp tôi làm việc với SQL, đọc hiểu luồng API của đối tác và tổ chức UAT từ đầu đến cuối.</p>
-                                <p class="introduce" data-i18n="about.p4">Song song với vai trò BA, tôi kiêm QC: viết hơn 1.000 test case cho các luồng liên quan đến tiền như kho, khuyến mãi, thanh toán, hóa đơn điện tử và chữ ký số; kiểm thử chức năng, hồi quy và UAT trước mỗi lần phát hành.</p>
+                                <p class="introduce" data-i18n="about.p4">Song song với vai trò BA, tôi kiêm QC: viết hơn 2.500 test case cho các luồng liên quan đến tiền như kho, khuyến mãi, thanh toán, hóa đơn điện tử và chữ ký số; kiểm thử chức năng, hồi quy và UAT trước mỗi lần phát hành.</p>
                                 <div class="about__buttons">
-                                    <a href="./new-cv/CV-Pham-Tan-Lan-Anh-BA.pdf" target="_blank" rel="noopener" class="downloadCV button" data-i18n="about.cv">CV Business Analyst</a>
-                                    <a href="./new-cv/CV-Pham-Tan-Lan-Anh-QC.pdf" target="_blank" rel="noopener" class="button button--ghost" data-i18n="about.cvOther">CV QA / QC</a>
+                                    <a href="./new-cv/CV-Pham-Tan-Lan-Anh-BA-VI.pdf" data-href-en="./new-cv/CV-Pham-Tan-Lan-Anh-BA-EN.pdf" data-cv target="_blank" rel="noopener" class="downloadCV button" data-i18n="about.cv">CV Business Analyst</a>
                                 </div>
                             </div>
                             <div class="about__highlights">
@@ -160,7 +166,7 @@
                         <div class="about__footer--item zoom onScroll">
                             <div class="icon"><i class='bx bxs-select-multiple'></i></div>
                             <div class="item__info counter">
-                                <h3 class="item__info--value number" data-target="1000" data-suffix="+">1.000+</h3>
+                                <h3 class="item__info--value number" data-target="2500" data-suffix="+">2.500+</h3>
                                 <p class="item__info--name" data-i18n="about.stat2">Test case đã viết</p>
                             </div>
                         </div>
@@ -239,7 +245,7 @@
                                 <p class="info__item--time" data-i18n="exp.kasTime">08/2025 – 11/2026</p>
                                 <h3 class="info__item--title">Business Analyst / QA</h3>
                                 <p class="info__item--description" data-i18n="exp.kasCompany">Công ty KAS</p>
-                                <p class="info__item--detail" data-i18n="exp.kasDetail">BA duy nhất trong nhóm 5 người, phụ trách 3 sản phẩm: nền tảng POS cho bán lẻ và F&amp;B, tích hợp thanh toán VPBank cho Liên minh Hợp tác xã, và KSign (chữ ký số, hợp đồng điện tử). Đặc tả yêu cầu, viết hơn 1.000 test case, kiểm thử chức năng, hồi quy và UAT, ghi nhận lỗi trên Jira, soạn tài liệu và hỗ trợ go-live cho 10 khách hàng.</p>
+                                <p class="info__item--detail" data-i18n="exp.kasDetail">BA duy nhất trong nhóm 5 người, phụ trách 3 sản phẩm: nền tảng POS cho bán lẻ và F&amp;B, tích hợp thanh toán VPBank cho Liên minh Hợp tác xã, và KSign (chữ ký số, hợp đồng điện tử). Đặc tả yêu cầu, viết hơn 2.500 test case, kiểm thử chức năng, hồi quy và UAT, ghi nhận lỗi trên Jira, soạn tài liệu và hỗ trợ go-live cho 10 khách hàng.</p>
                             </div>
                             <div class="info__item">
                                 <p class="info__item--time">03/2025 – 06/2025</p>
@@ -332,7 +338,7 @@
                                 <div class="case-facts">
                                     <div class="case-fact"><div class="case-fact__label" data-i18n="case.context">Bối cảnh</div><div data-i18n="pos.context">Một hệ thống phải vừa bán hàng, vừa quản lý kho, khuyến mãi, công nợ và xuất hóa đơn đúng quy định cho hộ kinh doanh.</div></div>
                                     <div class="case-fact"><div class="case-fact__label" data-i18n="case.role">Vai trò của tôi</div><div data-i18n="pos.role">BA duy nhất trong nhóm 5 người, kiêm QA: đặc tả, test case, tài liệu người dùng và hỗ trợ go-live.</div></div>
-                                    <div class="case-fact"><div class="case-fact__label" data-i18n="case.results">Kết quả</div><div data-i18n="pos.results"><b>1.000+</b> test case · <b>10</b> khách hàng go-live · <b>100+</b> thành viên hợp tác xã được đào tạo.</div></div>
+                                    <div class="case-fact"><div class="case-fact__label" data-i18n="case.results">Kết quả</div><div data-i18n="pos.results"><b>2.500+</b> test case · <b>10</b> khách hàng go-live · <b>100+</b> thành viên hợp tác xã được đào tạo.</div></div>
                                 </div>
 
                                 <div>
@@ -342,7 +348,7 @@
                                         <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did2"><b>Khuyến mãi:</b> voucher, flash sale, combo với quy tắc cộng dồn, điều kiện áp dụng và tình huống biên khi thanh toán, để các chương trình chồng nhau vẫn cho kết quả nhất quán.</span></li>
                                         <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did3"><b>Tài chính – kế toán:</b> phiếu thu chi sổ quỹ, công nợ khách hàng và kế toán đơn giản cho hộ kinh doanh.</span></li>
                                         <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did4"><b>Thuế và hóa đơn điện tử:</b> tự nghiên cứu quy định từ con số 0, đặc tả để hộ kinh doanh xuất hóa đơn trực tiếp từ POS mà vẫn đúng quy định.</span></li>
-                                        <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did5"><b>Kiểm thử:</b> viết hơn 1.000 test case từ yêu cầu, quy tắc nghiệp vụ và tiêu chí chấp nhận, phủ luồng chính, giá trị biên và tình huống biên; kiểm thử chức năng, hồi quy và UAT trên staging và production; ghi lỗi trên Jira (bước tái hiện, kết quả mong đợi và thực tế, bằng chứng, mức độ) và kiểm thử lại trước mỗi lần phát hành; đối chiếu số tồn kho bằng SQL.</span></li>
+                                        <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did5"><b>Kiểm thử:</b> viết hơn 2.500 test case từ yêu cầu, quy tắc nghiệp vụ và tiêu chí chấp nhận, phủ luồng chính, giá trị biên và tình huống biên; kiểm thử chức năng, hồi quy và UAT trên staging và production; ghi lỗi trên Jira (bước tái hiện, kết quả mong đợi và thực tế, bằng chứng, mức độ) và kiểm thử lại trước mỗi lần phát hành; đối chiếu số tồn kho bằng SQL.</span></li>
                                         <li><i class='bx bx-check-circle'></i><span data-i18n="pos.did6"><b>Triển khai:</b> hướng dẫn sử dụng, release note, tài liệu đào tạo; hỗ trợ go-live cho 10 khách hàng. Dùng ChatGPT, NotebookLM soạn nháp rồi đối chiếu với quy tắc nghiệp vụ thực tế.</span></li>
                                     </ul>
                                 </div>
@@ -602,6 +608,7 @@
         </div>
     </div>
     <script src="./i18n.js"></script>
+    <!-- role-script -->
     <script src="./app.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="./work3d.js"></script>

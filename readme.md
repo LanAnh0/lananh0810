@@ -23,7 +23,17 @@ npx serve .
 | `img/avatar.jpg` | Ảnh đại diện |
 | `img/favicon.svg` | Icon tab trình duyệt (sơ đồ luồng) |
 | `cv/` | CV tiếng Việt, tiếng Anh và portfolio bản in (mở rồi Ctrl + P để lưu PDF) |
-| `new-cv/` | CV PDF mới đang gắn trên trang: bản Business Analyst và bản QA / QC |
+| `new-cv/` | CV PDF đang gắn trên trang, mỗi vị trí một bản tiếng Việt và một bản tiếng Anh: `BA-VI/EN`, `Tester-VI/EN`, `Trien-khai-VI` / `Implementation-EN` |
+| `roles/*.js` | Nội dung riêng của từng portfolio theo vị trí (Tester, Triển khai): chữ tiếng Việt, tiếng Anh, link CV, thứ tự thẻ kỹ năng |
+| `tools/build-roles.js` | Sinh `tester/index.html` và `trien-khai/index.html` từ `index.html` + `roles/*.js` |
+| `tester/`, `trien-khai/` | Trang portfolio Tester và Triển khai (file sinh tự động, không sửa trực tiếp) |
+
+## Portfolio theo vị trí
+
+- Trang chính `/` là portfolio Business Analyst. Hai trang còn lại: `/tester` (Manual Tester) và `/trien-khai` (Chuyên viên Triển khai Phần mềm, tiếng Anh là Software Implementation Executive).
+- Thanh "BA · Tester · Triển khai" ở góc trên dùng để chuyển giữa các trang; ngôn ngữ đã chọn được giữ nguyên khi chuyển.
+- Mỗi CV ghi link portfolio đúng vị trí, bản tiếng Anh thêm `?lang=en`.
+- Sửa nội dung chung (dự án, sơ đồ, liên hệ...) trong `index.html` / `i18n.js`; sửa nội dung riêng của vị trí trong `roles/<vị trí>.js`. Sau đó chạy `node tools/build-roles.js` để sinh lại hai trang con rồi mới deploy.
 
 ## Hiệu ứng
 
